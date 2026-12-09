@@ -1,0 +1,372 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1860" height="2124" viewBox="0 0 1860 2124" role="img" aria-labelledby="title desc"><title id="title">40 个代理技能的工作流程</title><desc id="desc">上方为需求澄清、规格、拆票、实施和审查的两条路径，下方列出各技能的用途、触发方式和衔接条件。</desc>
+<defs><marker id="select" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1 L9 5 L0 9 Z" fill="#176248"/></marker><marker id="use" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1 L9 5 L0 9 Z" fill="#365a7a"/></marker></defs>
+<style>text{font-family:"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif}.id{font-family:Menlo,"DejaVu Sans Mono",monospace} a:hover .id{text-decoration:underline}</style>
+<rect x="0" y="0" width="1860" height="2124" rx="0" fill="#f7f7f1" stroke="none"/>
+<text x="50" y="69" font-size="47" fill="#18382f" font-weight="650" class="cn">从需求澄清到实现与审查</text>
+<text x="50" y="114" font-size="24" fill="#465c55" font-weight="400" class="cn">40 个技能的用途、触发方式与协作关系</text>
+<text x="1190" y="65" font-size="19" fill="#176248" font-weight="650" class="cn">点名</text>
+<text x="1245" y="65" font-size="19" fill="#18382f" font-weight="400" class="cn">用户显式启动（24）</text>
+<text x="1485" y="65" font-size="19" fill="#365a7a" font-weight="650" class="cn">可自动</text>
+<text x="1560" y="65" font-size="19" fill="#18382f" font-weight="400" class="cn">模型或用户启动（16）</text>
+<text x="1190" y="105" font-size="18" fill="#465c55" font-weight="400" class="cn">正式分发 27</text>
+<text x="1390" y="105" font-size="18" fill="#465c55" font-weight="400" class="cn">试验 9</text>
+<text x="1530" y="105" font-size="18" fill="#465c55" font-weight="400" class="cn">低频保留 4</text>
+<rect x="40" y="148" width="1780" height="510" rx="18" fill="#ffffff" stroke="#c5d5c9"/>
+<text x="65" y="195" font-size="29" fill="#18382f" font-weight="650" class="cn">工程主线</text>
+<path d="M 1240 185 H 1305" fill="none" stroke="#176248" stroke-width="3" stroke-linejoin="round" marker-end="url(#select)"/>
+<text x="1320" y="192" font-size="17" fill="#176248" font-weight="400" class="cn">用户选下一步</text>
+<path d="M 1493 185 H 1558" fill="none" stroke="#365a7a" stroke-width="3" stroke-linejoin="round" stroke-dasharray="8 6" marker-end="url(#use)"/>
+<text x="1573" y="192" font-size="17" fill="#365a7a" font-weight="400" class="cn">技能内调用</text>
+<path d="M 345 322 H 423" fill="none" stroke="#176248" stroke-width="3" stroke-linejoin="round" marker-end="url(#select)"/>
+<path d="M 679 322 H 763" fill="none" stroke="#176248" stroke-width="3" stroke-linejoin="round" marker-end="url(#select)"/>
+<path d="M 1005 322 H 1113" fill="none" stroke="#176248" stroke-width="3" stroke-linejoin="round" marker-end="url(#select)"/>
+<path d="M 965 396 V 520 H 1113" fill="none" stroke="#176248" stroke-width="3" stroke-linejoin="round" marker-end="url(#select)"/>
+<path d="M 208 396 V 570 H 1113" fill="none" stroke="#176248" stroke-width="3" stroke-linejoin="round" marker-end="url(#select)"/>
+<path d="M 1417 322 H 1453 V 412 H 1495" fill="none" stroke="#365a7a" stroke-width="3" stroke-linejoin="round" stroke-dasharray="8 6" marker-end="url(#use)"/>
+<path d="M 1417 534 H 1453 V 472 H 1495" fill="none" stroke="#365a7a" stroke-width="3" stroke-linejoin="round" stroke-dasharray="8 6" marker-end="url(#use)"/>
+<text x="355" y="305" font-size="17" fill="#176248" font-weight="650" class="cn">跨会话</text>
+<text x="1016" y="305" font-size="17" fill="#176248" font-weight="650" class="cn">整份规格</text>
+<text x="989" y="503" font-size="17" fill="#176248" font-weight="650" class="cn">逐票</text>
+<text x="265" y="558" font-size="19" fill="#176248" font-weight="650" class="cn">单次会话能完成：沿用已议定的方案，直接实现</text>
+<text x="66" y="627" font-size="18" fill="#465c55" font-weight="400" class="cn">需要实验时，可用 handoff 交接给 prototype，带着结果回到澄清阶段。</text>
+<text x="1050" y="627" font-size="18" fill="#465c55" font-weight="400" class="cn">首次使用工单流程，先用 setup-matt-pocock-skills 配好项目。</text>
+<a xlink:href="../../skills/engineering/grill-with-docs/SKILL.md" target="_blank"><title>打开 grill-with-docs 的 SKILL.md</title>
+<rect x="65" y="250" width="280" height="146" rx="10" fill="#f0f7f2" stroke="#afc7b9"/>
+<text x="80" y="281" font-size="22" fill="#18382f" font-weight="650" class="cn">澄清需求</text>
+<rect x="267" y="261" width="66" height="25" rx="5" fill="#e1eee7" stroke="none"/>
+<text x="284" y="279" font-size="15" fill="#176248" font-weight="650" class="cn">点名</text>
+<text x="80" y="313" font-size="21" fill="#18382f" font-weight="650" class="id">grill-with-docs</text>
+<text x="80" y="344" font-size="17" fill="#465c55" font-weight="400" class="cn">调用 grilling 追问约束，</text>
+<text x="80" y="368" font-size="17" fill="#465c55" font-weight="400" class="cn">用 domain-modeling 梳理术语。</text>
+</a>
+<a xlink:href="../../skills/engineering/to-spec/SKILL.md" target="_blank"><title>打开 to-spec 的 SKILL.md</title>
+<rect x="424" y="250" width="255" height="146" rx="10" fill="#f0f7f2" stroke="#afc7b9"/>
+<text x="439" y="281" font-size="22" fill="#18382f" font-weight="650" class="cn">写规格</text>
+<rect x="601" y="261" width="66" height="25" rx="5" fill="#e1eee7" stroke="none"/>
+<text x="618" y="279" font-size="15" fill="#176248" font-weight="650" class="cn">点名</text>
+<text x="439" y="313" font-size="21" fill="#18382f" font-weight="650" class="id">to-spec</text>
+<text x="439" y="344" font-size="17" fill="#465c55" font-weight="400" class="cn">综合已谈妥的需求，确认</text>
+<text x="439" y="368" font-size="17" fill="#465c55" font-weight="400" class="cn">测试接口，发布规格。</text>
+</a>
+<a xlink:href="../../skills/engineering/to-tickets/SKILL.md" target="_blank"><title>打开 to-tickets 的 SKILL.md</title>
+<rect x="764" y="250" width="241" height="146" rx="10" fill="#f0f7f2" stroke="#afc7b9"/>
+<text x="779" y="281" font-size="22" fill="#18382f" font-weight="650" class="cn">拆工单</text>
+<rect x="927" y="261" width="66" height="25" rx="5" fill="#e1eee7" stroke="none"/>
+<text x="944" y="279" font-size="15" fill="#176248" font-weight="650" class="cn">点名</text>
+<text x="779" y="313" font-size="21" fill="#18382f" font-weight="650" class="id">to-tickets</text>
+<text x="779" y="344" font-size="17" fill="#465c55" font-weight="400" class="cn">按可验收行为拆分，</text>
+<text x="779" y="368" font-size="17" fill="#465c55" font-weight="400" class="cn">写明阻塞关系，确认后发布。</text>
+</a>
+<a xlink:href="../../skills/engineering/implement-spec/SKILL.md" target="_blank"><title>打开 implement-spec 的 SKILL.md</title>
+<rect x="1114" y="250" width="303" height="146" rx="10" fill="#f0f7f2" stroke="#afc7b9"/>
+<text x="1129" y="281" font-size="22" fill="#18382f" font-weight="650" class="cn">整份规格实施</text>
+<rect x="1339" y="261" width="66" height="25" rx="5" fill="#e1eee7" stroke="none"/>
+<text x="1356" y="279" font-size="15" fill="#176248" font-weight="650" class="cn">点名</text>
+<text x="1129" y="313" font-size="21" fill="#18382f" font-weight="650" class="id">implement-spec</text>
+<text x="1129" y="344" font-size="17" fill="#465c55" font-weight="400" class="cn">就绪工单各用工作树、调用 tdd。</text>
+<text x="1129" y="368" font-size="17" fill="#465c55" font-weight="400" class="cn">全部合入集成分支后审查。</text>
+</a>
+<a xlink:href="../../skills/engineering/implement/SKILL.md" target="_blank"><title>打开 implement 的 SKILL.md</title>
+<rect x="1114" y="459" width="303" height="143" rx="10" fill="#f0f7f2" stroke="#afc7b9"/>
+<text x="1129" y="490" font-size="22" fill="#18382f" font-weight="650" class="cn">单项实施</text>
+<rect x="1339" y="470" width="66" height="25" rx="5" fill="#e1eee7" stroke="none"/>
+<text x="1356" y="488" font-size="15" fill="#176248" font-weight="650" class="cn">点名</text>
+<text x="1129" y="522" font-size="21" fill="#18382f" font-weight="650" class="id">implement</text>
+<text x="1129" y="553" font-size="17" fill="#465c55" font-weight="400" class="cn">在约定接口尽可能使用 tdd。</text>
+<text x="1129" y="577" font-size="17" fill="#465c55" font-weight="400" class="cn">先提交实现，再审查、追加修正。</text>
+</a>
+<a xlink:href="../../skills/engineering/code-review/SKILL.md" target="_blank"><title>打开 code-review 的 SKILL.md</title>
+<rect x="1496" y="369" width="303" height="150" rx="10" fill="#edf4f9" stroke="#b0c3cd"/>
+<text x="1511" y="400" font-size="22" fill="#18382f" font-weight="650" class="cn">双线审查</text>
+<rect x="1721" y="380" width="66" height="25" rx="5" fill="#e4edf4" stroke="none"/>
+<text x="1730" y="398" font-size="15" fill="#365a7a" font-weight="650" class="cn">可自动</text>
+<text x="1511" y="432" font-size="21" fill="#18382f" font-weight="650" class="id">code-review</text>
+<text x="1511" y="463" font-size="17" fill="#465c55" font-weight="400" class="cn">分别核对工程规范、原始规格。</text>
+<text x="1511" y="487" font-size="17" fill="#465c55" font-weight="400" class="cn">缺规格时说明该项跳过。</text>
+</a>
+<rect x="40" y="684" width="584" height="1350" rx="14" fill="#ffffff" stroke="#d2dad1"/>
+<text x="60" y="729" font-size="26" fill="#18382f" font-weight="650" class="cn">澄清与规划</text>
+<text x="60" y="762" font-size="18" fill="#465c55" font-weight="400" class="cn">正式技能 · 11 项</text>
+<a xlink:href="../../skills/engineering/ask-matt/SKILL.md" target="_blank"><title>打开 ask-matt 的 SKILL.md</title>
+<path d="M58 786 h548" stroke="#d7e0d8"/>
+<text x="60" y="815" font-size="21" fill="#18382f" font-weight="650" class="id">ask-matt</text>
+<rect x="533" y="794" width="66" height="25" rx="5" fill="#e1eee7" stroke="none"/>
+<text x="550" y="812" font-size="15" fill="#176248" font-weight="650" class="cn">点名</text>
+<text x="60" y="843" font-size="17" fill="#465c55" font-weight="400" class="cn">不知道从哪开始时，按情境推荐入口。</text>
+<text x="60" y="866" font-size="16" fill="#465c55" font-weight="400" class="cn">它给出路线建议，下一步由用户点名启动。</text>
+</a>
+<a xlink:href="../../skills/engineering/setup-matt-pocock-skills/SKILL.md" target="_blank"><title>打开 setup-matt-pocock-skills 的 SKILL.md</title>
+<path d="M58 891 h548" stroke="#d7e0d8"/>
+<text x="60" y="920" font-size="21" fill="#18382f" font-weight="650" class="id">setup-matt-pocock-skills</text>
+<rect x="533" y="899" width="66" height="25" rx="5" fill="#e1eee7" stroke="none"/>
+<text x="550" y="917" font-size="15" fill="#176248" font-weight="650" class="cn">点名</text>
+<text x="60" y="948" font-size="17" fill="#465c55" font-weight="400" class="cn">在项目中配置工单系统、标签和领域文档。</text>
+<text x="60" y="971" font-size="16" fill="#465c55" font-weight="400" class="cn">to-spec、to-tickets 缺少所需配置时会指向它。</text>
+</a>
+<a xlink:href="../../skills/productivity/grill-me/SKILL.md" target="_blank"><title>打开 grill-me 的 SKILL.md</title>
+<path d="M58 996 h548" stroke="#d7e0d8"/>
+<text x="60" y="1025" font-size="21" fill="#18382f" font-weight="650" class="id">grill-me</text>
+<rect x="533" y="1004" width="66" height="25" rx="5" fill="#e1eee7" stroke="none"/>
+<text x="550" y="1022" font-size="15" fill="#176248" font-weight="650" class="cn">点名</text>
+<text x="60" y="1053" font-size="17" fill="#465c55" font-weight="400" class="cn">没有项目目录时，用访谈推敲想法。</text>
+<text x="60" y="1076" font-size="16" fill="#465c55" font-weight="400" class="cn">内部调用 grilling；适合不需要写项目文档的讨论。</text>
+</a>
+<a xlink:href="../../skills/productivity/grilling/SKILL.md" target="_blank"><title>打开 grilling 的 SKILL.md</title>
+<path d="M58 1101 h548" stroke="#d7e0d8"/>
+<text x="60" y="1130" font-size="21" fill="#18382f" font-weight="650" class="id">grilling</text>
+<rect x="533" y="1109" width="66" height="25" rx="5" fill="#e4edf4" stroke="none"/>
+<text x="542" y="1127" font-size="15" fill="#365a7a" font-weight="650" class="cn">可自动</text>
+<text x="60" y="1158" font-size="17" fill="#465c55" font-weight="400" class="cn">逐轮追问真正会改变方案的决定。</text>
+<text x="60" y="1181" font-size="16" fill="#465c55" font-weight="400" class="cn">供 grill-me、grill-with-docs、triage 等复用。</text>
+</a>
+<a xlink:href="../../skills/engineering/domain-modeling/SKILL.md" target="_blank"><title>打开 domain-modeling 的 SKILL.md</title>
+<path d="M58 1206 h548" stroke="#d7e0d8"/>
+<text x="60" y="1235" font-size="21" fill="#18382f" font-weight="650" class="id">domain-modeling</text>
+<rect x="533" y="1214" width="66" height="25" rx="5" fill="#e4edf4" stroke="none"/>
+<text x="542" y="1232" font-size="15" fill="#365a7a" font-weight="650" class="cn">可自动</text>
+<text x="60" y="1263" font-size="17" fill="#465c55" font-weight="400" class="cn">检验领域术语，维护词汇表与设计决策记录。</text>
+<text x="60" y="1286" font-size="16" fill="#465c55" font-weight="400" class="cn">grill-with-docs 在访谈时调用；wayfinder 也会使用。</text>
+</a>
+<a xlink:href="../../skills/engineering/wayfinder/SKILL.md" target="_blank"><title>打开 wayfinder 的 SKILL.md</title>
+<path d="M58 1311 h548" stroke="#d7e0d8"/>
+<text x="60" y="1340" font-size="21" fill="#18382f" font-weight="650" class="id">wayfinder</text>
+<rect x="533" y="1319" width="66" height="25" rx="5" fill="#e1eee7" stroke="none"/>
+<text x="550" y="1337" font-size="15" fill="#176248" font-weight="650" class="cn">点名</text>
+<text x="60" y="1368" font-size="17" fill="#465c55" font-weight="400" class="cn">把跨会话的大目标整理成有依赖的决策工单。</text>
+<text x="60" y="1391" font-size="16" fill="#465c55" font-weight="400" class="cn">按需调用 research、prototype；决定清楚后可接 to-spec。</text>
+</a>
+<a xlink:href="../../skills/engineering/research/SKILL.md" target="_blank"><title>打开 research 的 SKILL.md</title>
+<path d="M58 1416 h548" stroke="#d7e0d8"/>
+<text x="60" y="1445" font-size="21" fill="#18382f" font-weight="650" class="id">research</text>
+<rect x="533" y="1424" width="66" height="25" rx="5" fill="#e4edf4" stroke="none"/>
+<text x="542" y="1442" font-size="15" fill="#365a7a" font-weight="650" class="cn">可自动</text>
+<text x="60" y="1473" font-size="17" fill="#465c55" font-weight="400" class="cn">查一手资料，把证据写成有来源的研究笔记。</text>
+<text x="60" y="1496" font-size="16" fill="#465c55" font-weight="400" class="cn">产出可带回需求访谈，也可用于解决 wayfinder 工单。</text>
+</a>
+<a xlink:href="../../skills/productivity/to-questionnaire/SKILL.md" target="_blank"><title>打开 to-questionnaire 的 SKILL.md</title>
+<path d="M58 1521 h548" stroke="#d7e0d8"/>
+<text x="60" y="1550" font-size="21" fill="#18382f" font-weight="650" class="id">to-questionnaire</text>
+<rect x="533" y="1529" width="66" height="25" rx="5" fill="#e1eee7" stroke="none"/>
+<text x="550" y="1547" font-size="15" fill="#176248" font-weight="650" class="cn">点名</text>
+<text x="60" y="1578" font-size="17" fill="#465c55" font-weight="400" class="cn">答案在他人手里时，编写针对决策的问卷。</text>
+<text x="60" y="1601" font-size="16" fill="#465c55" font-weight="400" class="cn">回收的答案可供 grill-with-docs 或 to-spec 使用。</text>
+</a>
+<a xlink:href="../../skills/engineering/prototype/SKILL.md" target="_blank"><title>打开 prototype 的 SKILL.md</title>
+<path d="M58 1626 h548" stroke="#d7e0d8"/>
+<text x="60" y="1655" font-size="21" fill="#18382f" font-weight="650" class="id">prototype</text>
+<rect x="533" y="1634" width="66" height="25" rx="5" fill="#e4edf4" stroke="none"/>
+<text x="542" y="1652" font-size="15" fill="#365a7a" font-weight="650" class="cn">可自动</text>
+<text x="60" y="1683" font-size="17" fill="#465c55" font-weight="400" class="cn">一个问题需要跑起来才能判断时，做逻辑或界面原型。</text>
+<text x="60" y="1706" font-size="16" fill="#465c55" font-weight="400" class="cn">可独立启动，或由 wayfinder 的原型工单调用。</text>
+</a>
+<a xlink:href="../../skills/productivity/handoff/SKILL.md" target="_blank"><title>打开 handoff 的 SKILL.md</title>
+<path d="M58 1731 h548" stroke="#d7e0d8"/>
+<text x="60" y="1760" font-size="21" fill="#18382f" font-weight="650" class="id">handoff</text>
+<rect x="533" y="1739" width="66" height="25" rx="5" fill="#e1eee7" stroke="none"/>
+<text x="550" y="1757" font-size="15" fill="#176248" font-weight="650" class="cn">点名</text>
+<text x="60" y="1788" font-size="17" fill="#465c55" font-weight="400" class="cn">把上下文整理成带时间的交接文档。</text>
+<text x="60" y="1811" font-size="16" fill="#465c55" font-weight="400" class="cn">换目录做原型、切换客户端或交给同事时使用。</text>
+</a>
+<a xlink:href="../../skills/engineering/triage/SKILL.md" target="_blank"><title>打开 triage 的 SKILL.md</title>
+<path d="M58 1836 h548" stroke="#d7e0d8"/>
+<text x="60" y="1865" font-size="21" fill="#18382f" font-weight="650" class="id">triage</text>
+<rect x="533" y="1844" width="66" height="25" rx="5" fill="#e1eee7" stroke="none"/>
+<text x="550" y="1862" font-size="15" fill="#176248" font-weight="650" class="cn">点名</text>
+<text x="60" y="1893" font-size="17" fill="#465c55" font-weight="400" class="cn">核实外部 issue 或 PR，判断补资料、接收或关闭。</text>
+<text x="60" y="1916" font-size="16" fill="#465c55" font-weight="400" class="cn">必要时调用 grilling 与 domain-modeling；就绪工单可接实现。</text>
+</a>
+<rect x="638" y="684" width="584" height="1350" rx="14" fill="#ffffff" stroke="#d2dad1"/>
+<text x="658" y="729" font-size="26" fill="#18382f" font-weight="650" class="cn">开发、收尾与日常协作</text>
+<text x="658" y="762" font-size="18" fill="#465c55" font-weight="400" class="cn">正式技能 · 10 项</text>
+<a xlink:href="../../skills/engineering/tdd/SKILL.md" target="_blank"><title>打开 tdd 的 SKILL.md</title>
+<path d="M656 786 h548" stroke="#d7e0d8"/>
+<text x="658" y="815" font-size="21" fill="#18382f" font-weight="650" class="id">tdd</text>
+<rect x="1131" y="794" width="66" height="25" rx="5" fill="#e4edf4" stroke="none"/>
+<text x="1140" y="812" font-size="15" fill="#365a7a" font-weight="650" class="cn">可自动</text>
+<text x="658" y="843" font-size="17" fill="#465c55" font-weight="400" class="cn">用失败测试驱动一个行为，再实现、重构。</text>
+<text x="658" y="866" font-size="16" fill="#465c55" font-weight="400" class="cn">两条实现路线均使用；接口设计有疑问时调用 codebase-design。</text>
+</a>
+<a xlink:href="../../skills/engineering/codebase-design/SKILL.md" target="_blank"><title>打开 codebase-design 的 SKILL.md</title>
+<path d="M656 891 h548" stroke="#d7e0d8"/>
+<text x="658" y="920" font-size="21" fill="#18382f" font-weight="650" class="id">codebase-design</text>
+<rect x="1131" y="899" width="66" height="25" rx="5" fill="#e4edf4" stroke="none"/>
+<text x="1140" y="917" font-size="15" fill="#365a7a" font-weight="650" class="cn">可自动</text>
+<text x="658" y="948" font-size="17" fill="#465c55" font-weight="400" class="cn">比较模块接口与测试边界，减少调用方要懂的细节。</text>
+<text x="658" y="971" font-size="16" fill="#465c55" font-weight="400" class="cn">TDD、架构改进和试验性的 TypeScript 模块设置复用它。</text>
+</a>
+<a xlink:href="../../skills/engineering/improve-codebase-architecture/SKILL.md" target="_blank"><title>打开 improve-codebase-architecture 的 SKILL.md</title>
+<path d="M656 996 h548" stroke="#d7e0d8"/>
+<text x="658" y="1025" font-size="21" fill="#18382f" font-weight="650" class="id">improve-codebase-architecture</text>
+<rect x="1131" y="1004" width="66" height="25" rx="5" fill="#e1eee7" stroke="none"/>
+<text x="1148" y="1022" font-size="15" fill="#176248" font-weight="650" class="cn">点名</text>
+<text x="658" y="1053" font-size="17" fill="#465c55" font-weight="400" class="cn">调查模块边界，用报告列出值得改进的候选。</text>
+<text x="658" y="1076" font-size="16" fill="#465c55" font-weight="400" class="cn">先用 codebase-design，选中后调用 grilling 与 domain-modeling。</text>
+</a>
+<a xlink:href="../../skills/engineering/diagnosing-bugs/SKILL.md" target="_blank"><title>打开 diagnosing-bugs 的 SKILL.md</title>
+<path d="M656 1101 h548" stroke="#d7e0d8"/>
+<text x="658" y="1130" font-size="21" fill="#18382f" font-weight="650" class="id">diagnosing-bugs</text>
+<rect x="1131" y="1109" width="66" height="25" rx="5" fill="#e4edf4" stroke="none"/>
+<text x="1140" y="1127" font-size="15" fill="#365a7a" font-weight="650" class="cn">可自动</text>
+<text x="658" y="1158" font-size="17" fill="#465c55" font-weight="400" class="cn">先稳定复现，再缩小范围、检验假设并做回归测试。</text>
+<text x="658" y="1181" font-size="16" fill="#465c55" font-weight="400" class="cn">从故障直接进入；修完可用 retro 复盘。</text>
+</a>
+<a xlink:href="../../skills/engineering/pr/SKILL.md" target="_blank"><title>打开 pr 的 SKILL.md</title>
+<path d="M656 1206 h548" stroke="#d7e0d8"/>
+<text x="658" y="1235" font-size="21" fill="#18382f" font-weight="650" class="id">pr</text>
+<rect x="1131" y="1214" width="66" height="25" rx="5" fill="#e4edf4" stroke="none"/>
+<text x="1140" y="1232" font-size="15" fill="#365a7a" font-weight="650" class="cn">可自动</text>
+<text x="658" y="1263" font-size="17" fill="#465c55" font-weight="400" class="cn">撰写 PR 正文，给出变更证据与合并风险。</text>
+<text x="658" y="1286" font-size="16" fill="#465c55" font-weight="400" class="cn">在工作需要发起 PR 时使用。</text>
+</a>
+<a xlink:href="../../skills/engineering/retro/SKILL.md" target="_blank"><title>打开 retro 的 SKILL.md</title>
+<path d="M656 1311 h548" stroke="#d7e0d8"/>
+<text x="658" y="1340" font-size="21" fill="#18382f" font-weight="650" class="id">retro</text>
+<rect x="1131" y="1319" width="66" height="25" rx="5" fill="#e1eee7" stroke="none"/>
+<text x="1148" y="1337" font-size="15" fill="#176248" font-weight="650" class="cn">点名</text>
+<text x="658" y="1368" font-size="17" fill="#465c55" font-weight="400" class="cn">复盘会话，找到项目指引、工具或检查可改进的地方。</text>
+<text x="658" y="1391" font-size="16" fill="#465c55" font-weight="400" class="cn">调用 writing-for-agents，指导面向代理的文件怎么写。</text>
+</a>
+<a xlink:href="../../skills/productivity/writing-for-agents/SKILL.md" target="_blank"><title>打开 writing-for-agents 的 SKILL.md</title>
+<path d="M656 1416 h548" stroke="#d7e0d8"/>
+<text x="658" y="1445" font-size="21" fill="#18382f" font-weight="650" class="id">writing-for-agents</text>
+<rect x="1131" y="1424" width="66" height="25" rx="5" fill="#e4edf4" stroke="none"/>
+<text x="1140" y="1442" font-size="15" fill="#365a7a" font-weight="650" class="cn">可自动</text>
+<text x="658" y="1473" font-size="17" fill="#465c55" font-weight="400" class="cn">编写技能、项目指引和按需加载的参考材料。</text>
+<text x="658" y="1496" font-size="16" fill="#465c55" font-weight="400" class="cn">可独立使用，也为 retro 提供写作规则。</text>
+</a>
+<a xlink:href="../../skills/engineering/wizard/SKILL.md" target="_blank"><title>打开 wizard 的 SKILL.md</title>
+<path d="M656 1521 h548" stroke="#d7e0d8"/>
+<text x="658" y="1550" font-size="21" fill="#18382f" font-weight="650" class="id">wizard</text>
+<rect x="1131" y="1529" width="66" height="25" rx="5" fill="#e4edf4" stroke="none"/>
+<text x="1140" y="1547" font-size="15" fill="#365a7a" font-weight="650" class="cn">可自动</text>
+<text x="658" y="1578" font-size="17" fill="#465c55" font-weight="400" class="cn">把必须人工完成的配置步骤写成交互式 Bash 向导。</text>
+<text x="658" y="1601" font-size="16" fill="#465c55" font-weight="400" class="cn">在授权、配置外部服务等步骤需要用户操作时使用。</text>
+</a>
+<a xlink:href="../../skills/productivity/wait-what/SKILL.md" target="_blank"><title>打开 wait-what 的 SKILL.md</title>
+<path d="M656 1626 h548" stroke="#d7e0d8"/>
+<text x="658" y="1655" font-size="21" fill="#18382f" font-weight="650" class="id">wait-what</text>
+<rect x="1131" y="1634" width="66" height="25" rx="5" fill="#e1eee7" stroke="none"/>
+<text x="1148" y="1652" font-size="15" fill="#176248" font-weight="650" class="cn">点名</text>
+<text x="658" y="1683" font-size="17" fill="#465c55" font-weight="400" class="cn">上一段没听懂时，补背景、用项目术语重新解释。</text>
+<text x="658" y="1706" font-size="16" fill="#465c55" font-weight="400" class="cn">可在澄清、实施或审查的任意阶段打断使用。</text>
+</a>
+<a xlink:href="../../skills/productivity/teach/SKILL.md" target="_blank"><title>打开 teach 的 SKILL.md</title>
+<path d="M656 1731 h548" stroke="#d7e0d8"/>
+<text x="658" y="1760" font-size="21" fill="#18382f" font-weight="650" class="id">teach</text>
+<rect x="1131" y="1739" width="66" height="25" rx="5" fill="#e1eee7" stroke="none"/>
+<text x="1148" y="1757" font-size="15" fill="#176248" font-weight="650" class="cn">点名</text>
+<text x="658" y="1788" font-size="17" fill="#465c55" font-weight="400" class="cn">在目录中保存学习目标和进展，跨会话安排练习。</text>
+<text x="658" y="1811" font-size="16" fill="#465c55" font-weight="400" class="cn">学习某个概念时单独使用。</text>
+</a>
+<rect x="1236" y="684" width="584" height="1350" rx="14" fill="#ffffff" stroke="#d2dad1"/>
+<text x="1256" y="729" font-size="26" fill="#18382f" font-weight="650" class="cn">试验与低频工具</text>
+<text x="1256" y="762" font-size="18" fill="#465c55" font-weight="400" class="cn">试验 9 项 · 低频 4 项</text>
+<text x="1256" y="805" font-size="16" fill="#885322" font-weight="650" class="cn">公开试验</text>
+<a xlink:href="../../skills/in-progress/chief-of-staff/SKILL.md" target="_blank"><title>打开 chief-of-staff 的 SKILL.md</title>
+<path d="M1254 818 h548" stroke="#d7e0d8"/>
+<text x="1256" y="847" font-size="21" fill="#18382f" font-weight="650" class="id">chief-of-staff</text>
+<rect x="1729" y="826" width="66" height="25" rx="5" fill="#e1eee7" stroke="none"/>
+<text x="1746" y="844" font-size="15" fill="#176248" font-weight="650" class="cn">点名</text>
+<text x="1256" y="875" font-size="17" fill="#465c55" font-weight="400" class="cn">把工作委派给新上下文，并将经验记入共享记录。</text>
+<text x="1256" y="898" font-size="16" fill="#465c55" font-weight="400" class="cn">和 retro 的复盘思路配合，适合跨会话协作。</text>
+</a>
+<a xlink:href="../../skills/in-progress/claude-handoff/SKILL.md" target="_blank"><title>打开 claude-handoff 的 SKILL.md</title>
+<path d="M1254 907 h548" stroke="#d7e0d8"/>
+<text x="1256" y="936" font-size="21" fill="#18382f" font-weight="650" class="id">claude-handoff</text>
+<rect x="1729" y="915" width="66" height="25" rx="5" fill="#e1eee7" stroke="none"/>
+<text x="1746" y="933" font-size="15" fill="#176248" font-weight="650" class="cn">点名</text>
+<text x="1256" y="964" font-size="17" fill="#465c55" font-weight="400" class="cn">生成摘要并启动 Claude 后台会话接手。</text>
+<text x="1256" y="987" font-size="16" fill="#465c55" font-weight="400" class="cn">需要 Claude CLI；普通文档交接可选 handoff。</text>
+</a>
+<a xlink:href="../../skills/in-progress/loop-me/SKILL.md" target="_blank"><title>打开 loop-me 的 SKILL.md</title>
+<path d="M1254 996 h548" stroke="#d7e0d8"/>
+<text x="1256" y="1025" font-size="21" fill="#18382f" font-weight="650" class="id">loop-me</text>
+<rect x="1729" y="1004" width="66" height="25" rx="5" fill="#e1eee7" stroke="none"/>
+<text x="1746" y="1022" font-size="15" fill="#176248" font-weight="650" class="cn">点名</text>
+<text x="1256" y="1053" font-size="17" fill="#465c55" font-weight="400" class="cn">通过多轮访谈，把重复工作写成工作流规格。</text>
+<text x="1256" y="1076" font-size="16" fill="#465c55" font-weight="400" class="cn">沿用 grilling 的方法，在当前目录持续更新规格。</text>
+</a>
+<a xlink:href="../../skills/in-progress/perfect-docs/SKILL.md" target="_blank"><title>打开 perfect-docs 的 SKILL.md</title>
+<path d="M1254 1085 h548" stroke="#d7e0d8"/>
+<text x="1256" y="1114" font-size="21" fill="#18382f" font-weight="650" class="id">perfect-docs</text>
+<rect x="1729" y="1093" width="66" height="25" rx="5" fill="#e4edf4" stroke="none"/>
+<text x="1738" y="1111" font-size="15" fill="#365a7a" font-weight="650" class="cn">可自动</text>
+<text x="1256" y="1142" font-size="17" fill="#465c55" font-weight="400" class="cn">规划库文档的入门、学习、指南和参考内容。</text>
+<text x="1256" y="1165" font-size="16" fill="#465c55" font-weight="400" class="cn">用于检查示例、公开接口和跨页链接。</text>
+</a>
+<a xlink:href="../../skills/in-progress/setup-ts-deep-modules/SKILL.md" target="_blank"><title>打开 setup-ts-deep-modules 的 SKILL.md</title>
+<path d="M1254 1174 h548" stroke="#d7e0d8"/>
+<text x="1256" y="1203" font-size="21" fill="#18382f" font-weight="650" class="id">setup-ts-deep-modules</text>
+<rect x="1729" y="1182" width="66" height="25" rx="5" fill="#e1eee7" stroke="none"/>
+<text x="1746" y="1200" font-size="15" fill="#176248" font-weight="650" class="cn">点名</text>
+<text x="1256" y="1231" font-size="17" fill="#465c55" font-weight="400" class="cn">为 TypeScript 模块设置入口与依赖检查。</text>
+<text x="1256" y="1254" font-size="16" fill="#465c55" font-weight="400" class="cn">调用 codebase-design，并用 dependency-cruiser 落实规则。</text>
+</a>
+<a xlink:href="../../skills/in-progress/software-factory/SKILL.md" target="_blank"><title>打开 software-factory 的 SKILL.md</title>
+<path d="M1254 1263 h548" stroke="#d7e0d8"/>
+<text x="1256" y="1292" font-size="21" fill="#18382f" font-weight="650" class="id">software-factory</text>
+<rect x="1729" y="1271" width="66" height="25" rx="5" fill="#e1eee7" stroke="none"/>
+<text x="1746" y="1289" font-size="15" fill="#176248" font-weight="650" class="cn">点名</text>
+<text x="1256" y="1320" font-size="17" fill="#465c55" font-weight="400" class="cn">讨论软件工厂时统一任务、运行和执行环境的术语。</text>
+<text x="1256" y="1343" font-size="16" fill="#465c55" font-weight="400" class="cn">可配合访谈使用。点名策略在 Codex 端缺少配套配置。</text>
+</a>
+<a xlink:href="../../skills/in-progress/writing-fragments/SKILL.md" target="_blank"><title>打开 writing-fragments 的 SKILL.md</title>
+<path d="M1254 1352 h548" stroke="#d7e0d8"/>
+<text x="1256" y="1381" font-size="21" fill="#18382f" font-weight="650" class="id">writing-fragments</text>
+<rect x="1729" y="1360" width="66" height="25" rx="5" fill="#e1eee7" stroke="none"/>
+<text x="1746" y="1378" font-size="15" fill="#176248" font-weight="650" class="cn">点名</text>
+<text x="1256" y="1409" font-size="17" fill="#465c55" font-weight="400" class="cn">访谈作者，将零散经历和想法收集成写作素材。</text>
+<text x="1256" y="1432" font-size="16" fill="#465c55" font-weight="400" class="cn">素材可交给下列两种写作方式，由用户选择。</text>
+</a>
+<a xlink:href="../../skills/in-progress/writing-shape/SKILL.md" target="_blank"><title>打开 writing-shape 的 SKILL.md</title>
+<path d="M1254 1441 h548" stroke="#d7e0d8"/>
+<text x="1256" y="1470" font-size="21" fill="#18382f" font-weight="650" class="id">writing-shape</text>
+<rect x="1729" y="1449" width="66" height="25" rx="5" fill="#e1eee7" stroke="none"/>
+<text x="1746" y="1467" font-size="15" fill="#176248" font-weight="650" class="cn">点名</text>
+<text x="1256" y="1498" font-size="17" fill="#465c55" font-weight="400" class="cn">拿已有素材逐段讨论内容的结构和表达形式。</text>
+<text x="1256" y="1521" font-size="16" fill="#465c55" font-weight="400" class="cn">适合已有文稿或访谈记录、希望边讨论边成文时。</text>
+</a>
+<a xlink:href="../../skills/in-progress/writing-beats/SKILL.md" target="_blank"><title>打开 writing-beats 的 SKILL.md</title>
+<path d="M1254 1530 h548" stroke="#d7e0d8"/>
+<text x="1256" y="1559" font-size="21" fill="#18382f" font-weight="650" class="id">writing-beats</text>
+<rect x="1729" y="1538" width="66" height="25" rx="5" fill="#e1eee7" stroke="none"/>
+<text x="1746" y="1556" font-size="15" fill="#176248" font-weight="650" class="cn">点名</text>
+<text x="1256" y="1587" font-size="17" fill="#465c55" font-weight="400" class="cn">从素材中选起点，再依据读者已知内容逐段推进。</text>
+<text x="1256" y="1610" font-size="16" fill="#465c55" font-weight="400" class="cn">适合逐段选择文章下一步如何展开。</text>
+</a>
+<text x="1256" y="1638" font-size="16" fill="#885322" font-weight="650" class="cn">低频保留</text>
+<a xlink:href="../../skills/misc/git-guardrails-claude-code/SKILL.md" target="_blank"><title>打开 git-guardrails-claude-code 的 SKILL.md</title>
+<path d="M1254 1651 h548" stroke="#d7e0d8"/>
+<text x="1256" y="1680" font-size="21" fill="#18382f" font-weight="650" class="id">git-guardrails-claude-code</text>
+<rect x="1729" y="1659" width="66" height="25" rx="5" fill="#e4edf4" stroke="none"/>
+<text x="1738" y="1677" font-size="15" fill="#365a7a" font-weight="650" class="cn">可自动</text>
+<text x="1256" y="1708" font-size="17" fill="#465c55" font-weight="400" class="cn">为 Claude Code 设置 Git 命令执行前检查。</text>
+<text x="1256" y="1731" font-size="16" fill="#465c55" font-weight="400" class="cn">匹配预设危险操作时阻止执行。</text>
+</a>
+<a xlink:href="../../skills/misc/migrate-to-shoehorn/SKILL.md" target="_blank"><title>打开 migrate-to-shoehorn 的 SKILL.md</title>
+<path d="M1254 1740 h548" stroke="#d7e0d8"/>
+<text x="1256" y="1769" font-size="21" fill="#18382f" font-weight="650" class="id">migrate-to-shoehorn</text>
+<rect x="1729" y="1748" width="66" height="25" rx="5" fill="#e4edf4" stroke="none"/>
+<text x="1738" y="1766" font-size="15" fill="#365a7a" font-weight="650" class="cn">可自动</text>
+<text x="1256" y="1797" font-size="17" fill="#465c55" font-weight="400" class="cn">迁移 TypeScript 测试中构造部分对象的类型断言。</text>
+<text x="1256" y="1820" font-size="16" fill="#465c55" font-weight="400" class="cn">按测试替身的形状选择 shoehorn 写法。</text>
+</a>
+<a xlink:href="../../skills/misc/scaffold-exercises/SKILL.md" target="_blank"><title>打开 scaffold-exercises 的 SKILL.md</title>
+<path d="M1254 1829 h548" stroke="#d7e0d8"/>
+<text x="1256" y="1858" font-size="21" fill="#18382f" font-weight="650" class="id">scaffold-exercises</text>
+<rect x="1729" y="1837" width="66" height="25" rx="5" fill="#e4edf4" stroke="none"/>
+<text x="1738" y="1855" font-size="15" fill="#365a7a" font-weight="650" class="cn">可自动</text>
+<text x="1256" y="1886" font-size="17" fill="#465c55" font-weight="400" class="cn">按编号、练习变体和解答的约定生成教学目录。</text>
+<text x="1256" y="1909" font-size="16" fill="#465c55" font-weight="400" class="cn">需要把教学计划落成可写代码的练习时使用。</text>
+</a>
+<a xlink:href="../../skills/misc/setup-pre-commit/SKILL.md" target="_blank"><title>打开 setup-pre-commit 的 SKILL.md</title>
+<path d="M1254 1918 h548" stroke="#d7e0d8"/>
+<text x="1256" y="1947" font-size="21" fill="#18382f" font-weight="650" class="id">setup-pre-commit</text>
+<rect x="1729" y="1926" width="66" height="25" rx="5" fill="#e4edf4" stroke="none"/>
+<text x="1738" y="1944" font-size="15" fill="#365a7a" font-weight="650" class="cn">可自动</text>
+<text x="1256" y="1975" font-size="17" fill="#465c55" font-weight="400" class="cn">为项目设置 Husky 和暂存文件检查。</text>
+<text x="1256" y="1998" font-size="16" fill="#465c55" font-weight="400" class="cn">在提交前运行格式、类型或测试检查。</text>
+</a>
+<text x="52" y="2083" font-size="18" fill="#465c55" font-weight="400" class="cn">触发方式依据各 SKILL.md 的声明；正式分发范围依据插件清单。点击 SVG 中的技能名可在本地打开源文件。</text>
+<text x="1515" y="2083" font-size="19" fill="#465c55" font-weight="400" class="id">skills-mt   /   9169c92</text>
+</svg>

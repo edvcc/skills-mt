@@ -1,0 +1,388 @@
+{
+  "title": "代码变更审阅 · understand",
+  "summary": "",
+  "base": "9169c92",
+  "branch": "understand",
+  "generatedAt": "2026-12-09 13:04",
+  "files": [
+    {
+      "path": ".idea/.gitignore",
+      "oldPath": ".idea/.gitignore",
+      "status": "A",
+      "language": "none",
+      "binary": false,
+      "additions": 12,
+      "deletions": 0,
+      "hunks": [
+        {
+          "header": "@@ -0,0 +1,12 @@",
+          "context": "",
+          "lines": [
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 1,
+              "text": "# 默认忽略的文件"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 2,
+              "text": "/shelf/"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 3,
+              "text": "/workspace.xml"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 4,
+              "text": "# Markdown 个人设置"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 5,
+              "text": "/markdown.xml"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 6,
+              "text": "# 基于编辑器的 HTTP 客户端请求"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 7,
+              "text": "/httpRequests/"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 8,
+              "text": "# 已忽略包含查询文件的默认文件夹"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 9,
+              "text": "/queries/"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 10,
+              "text": "# Datasource local storage ignored files"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 11,
+              "text": "/dataSources/"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 12,
+              "text": "/dataSources.local.xml"
+            },
+            {
+              "type": "ctx",
+              "oldNo": 0,
+              "newNo": 13,
+              "text": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": ".idea/conventionalCommit.xml",
+      "oldPath": ".idea/conventionalCommit.xml",
+      "status": "A",
+      "language": "markup",
+      "binary": false,
+      "additions": 4,
+      "deletions": 0,
+      "hunks": [
+        {
+          "header": "@@ -0,0 +1,4 @@",
+          "context": "",
+          "lines": [
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 1,
+              "text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 2,
+              "text": "<project version=\"4\">"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 3,
+              "text": "  <component name=\"general\" version=\"2\" />"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 4,
+              "text": "</project>"
+            },
+            {
+              "type": "ctx",
+              "oldNo": 0,
+              "newNo": 5,
+              "text": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": ".idea/modules.xml",
+      "oldPath": ".idea/modules.xml",
+      "status": "A",
+      "language": "markup",
+      "binary": false,
+      "additions": 8,
+      "deletions": 0,
+      "hunks": [
+        {
+          "header": "@@ -0,0 +1,8 @@",
+          "context": "",
+          "lines": [
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 1,
+              "text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 2,
+              "text": "<project version=\"4\">"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 3,
+              "text": "  <component name=\"ProjectModuleManager\">"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 4,
+              "text": "    <modules>"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 5,
+              "text": "      <module fileurl=\"file://$PROJECT_DIR$/.idea/skills-mt.iml\" filepath=\"$PROJECT_DIR$/.idea/skills-mt.iml\" />"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 6,
+              "text": "    </modules>"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 7,
+              "text": "  </component>"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 8,
+              "text": "</project>"
+            },
+            {
+              "type": "ctx",
+              "oldNo": 0,
+              "newNo": 9,
+              "text": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": ".idea/skills-mt.iml",
+      "oldPath": ".idea/skills-mt.iml",
+      "status": "A",
+      "language": "none",
+      "binary": false,
+      "additions": 8,
+      "deletions": 0,
+      "hunks": [
+        {
+          "header": "@@ -0,0 +1,8 @@",
+          "context": "",
+          "lines": [
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 1,
+              "text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 2,
+              "text": "<module type=\"WEB_MODULE\" version=\"4\">"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 3,
+              "text": "  <component name=\"NewModuleRootManager\">"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 4,
+              "text": "    <content url=\"file://$MODULE_DIR$\" />"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 5,
+              "text": "    <orderEntry type=\"inheritedJdk\" />"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 6,
+              "text": "    <orderEntry type=\"sourceFolder\" forTests=\"false\" />"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 7,
+              "text": "  </component>"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 8,
+              "text": "</module>"
+            },
+            {
+              "type": "ctx",
+              "oldNo": 0,
+              "newNo": 9,
+              "text": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": ".idea/vcs.xml",
+      "oldPath": ".idea/vcs.xml",
+      "status": "A",
+      "language": "markup",
+      "binary": false,
+      "additions": 13,
+      "deletions": 0,
+      "hunks": [
+        {
+          "header": "@@ -0,0 +1,13 @@",
+          "context": "",
+          "lines": [
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 1,
+              "text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 2,
+              "text": "<project version=\"4\">"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 3,
+              "text": "  <component name=\"CommitMessageInspectionProfile\">"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 4,
+              "text": "    <profile version=\"1.0\">"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 5,
+              "text": "      <inspection_tool class=\"CommitFormat\" enabled=\"true\" level=\"WARNING\" enabled_by_default=\"true\" />"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 6,
+              "text": "      <inspection_tool class=\"CommitMessageSpellChecking\" enabled=\"true\" level=\"TYPO\" enabled_by_default=\"true\" />"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 7,
+              "text": "      <inspection_tool class=\"CommitNamingConvention\" enabled=\"true\" level=\"WARNING\" enabled_by_default=\"true\" />"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 8,
+              "text": "    </profile>"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 9,
+              "text": "  </component>"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 10,
+              "text": "  <component name=\"VcsDirectoryMappings\">"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 11,
+              "text": "    <mapping directory=\"\" vcs=\"Git\" />"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 12,
+              "text": "  </component>"
+            },
+            {
+              "type": "add",
+              "oldNo": null,
+              "newNo": 13,
+              "text": "</project>"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

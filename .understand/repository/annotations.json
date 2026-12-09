@@ -1,0 +1,3207 @@
+{
+  "title": "skills-mt · 全仓中文导读",
+  "summary": "40 个技能入口，27 个随插件分发。技能主体在 SKILL.md，客户端读取调用策略，脚本和工作流负责校验、打包与版本维护。",
+  "files": [
+    {
+      "path": ".agents/adr/0001-explicit-setup-pointer-only-for-hard-dependencies.md",
+      "summary": "记录哪些前置条件必须提示用户先运行项目设置，避免为可选信息无端阻塞流程。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "记录哪些前置条件必须提示用户先运行项目设置，避免为可选信息无端阻塞流程。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".agents/adr/0002-ship-as-a-claude-code-plugin.md",
+      "summary": "记录选择原生插件、用清单显式列出正式技能以及安装渠道演变的设计依据。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "记录选择原生插件、用清单显式列出正式技能以及安装渠道演变的设计依据。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".agents/install-block.md",
+      "summary": "按客户端维护安装命令的统一原文，README 和用户文档可据此同步。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "按客户端维护安装命令的统一原文，README 和用户文档可据此同步。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".agents/invocation.md",
+      "summary": "规定显式和隐式调用的区别，以及 Claude Code 与 Codex 如何分别声明只允许人工触发。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 5,
+          "end": 10,
+          "requirement": "跨客户端成对配置",
+          "explanation": "Claude Code 读取技能头部，Codex 的对应策略在 agents/openai.yaml。本快照中 software-factory 缺少后一个文件。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".agents/writing-docs.md",
+      "summary": "定义正式技能用户文档的结构、常见问题来源和完成标准，也规定了移除技能后如何保留归档页。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "定义正式技能用户文档的结构、常见问题来源和完成标准，也规定了移除技能后如何保留归档页。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".changeset/README.md",
+      "summary": "解释如何使用 Changesets 提交版本变更说明。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "解释如何使用 Changesets 提交版本变更说明。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".changeset/adr-when-a-decision-changes.md",
+      "summary": "领域决策被推翻时新建 ADR，并在原记录标明替代关系。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 2,
+          "end": 2,
+          "requirement": "版本说明",
+          "explanation": "此条目标记 patch 版本变更，由 Changesets 在生成版本 PR 时汇总。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".changeset/architecture-load-domain-modeling.md",
+      "summary": "架构访谈开始时加载领域建模指引，以便识别值得写成 ADR 的决定。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 2,
+          "end": 2,
+          "requirement": "版本说明",
+          "explanation": "此条目标记 patch 版本变更，由 Changesets 在生成版本 PR 时汇总。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".changeset/bounded-context-link.md",
+      "summary": "领域文档补充了限界上下文概念的出处。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 2,
+          "end": 2,
+          "requirement": "版本说明",
+          "explanation": "此条目标记 patch 版本变更，由 Changesets 在生成版本 PR 时汇总。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".changeset/chief-of-staff-delegate-remember.md",
+      "summary": "将委派任务与留下可延续的工作记录确立为两项主要职责。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 2,
+          "end": 2,
+          "requirement": "版本说明",
+          "explanation": "此条目标记 patch 版本变更，由 Changesets 在生成版本 PR 时汇总。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".changeset/chief-of-staff-shared-wiki-procedures.md",
+      "summary": "先寻找共享 wiki，再决定是否新建，并选择部分会话做复盘。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 2,
+          "end": 2,
+          "requirement": "版本说明",
+          "explanation": "此条目标记 patch 版本变更，由 Changesets 在生成版本 PR 时汇总。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".changeset/chief-of-staff-soften.md",
+      "summary": "回报优先呈现结果和需要用户决定的事项，放宽固定长度要求。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 2,
+          "end": 2,
+          "requirement": "版本说明",
+          "explanation": "此条目标记 patch 版本变更，由 Changesets 在生成版本 PR 时汇总。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".changeset/code-review-uncommitted.md",
+      "summary": "把暂存、未暂存和未跟踪的工作纳入审阅。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 2,
+          "end": 2,
+          "requirement": "版本说明",
+          "explanation": "此条目标记 patch 版本变更，由 Changesets 在生成版本 PR 时汇总。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".changeset/config.json",
+      "summary": "将版本记录关联到 main，对私有包启用版本计算与打标签。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "将版本记录关联到 main，对私有包启用版本计算与打标签。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".changeset/deep-modules-type-only-imports.md",
+      "summary": "检查只导入类型的深层引用，并区分纯类型循环与运行时循环。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 2,
+          "end": 2,
+          "requirement": "版本说明",
+          "explanation": "此条目标记 patch 版本变更，由 Changesets 在生成版本 PR 时汇总。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".changeset/glossary-bold-terms.md",
+      "summary": "在定义中突出引用的其他术语，并写清它们之间的关系。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 2,
+          "end": 2,
+          "requirement": "版本说明",
+          "explanation": "此条目标记 patch 版本变更，由 Changesets 在生成版本 PR 时汇总。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".changeset/grilling-drop-dont-block.md",
+      "summary": "等调查结果返回后再提问，避免用户回答仍可能变化的问题。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 2,
+          "end": 2,
+          "requirement": "版本说明",
+          "explanation": "此条目标记 minor 版本变更，由 Changesets 在生成版本 PR 时汇总。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".changeset/handoff-dated.md",
+      "summary": "在交接文档记录时间，并要求接手者复核分支、PR 和工单状态。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 2,
+          "end": 2,
+          "requirement": "版本说明",
+          "explanation": "此条目标记 patch 版本变更，由 Changesets 在生成版本 PR 时汇总。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".changeset/implement-commit-before-review.md",
+      "summary": "记录 implement 改为先提交再审查。该条目中关于审查范围的历史理由，需结合当前 code-review 指令理解。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 2,
+          "end": 2,
+          "requirement": "版本说明",
+          "explanation": "此条目标记 patch 版本变更，由 Changesets 在生成版本 PR 时汇总。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".changeset/implement-fetch-spec.md",
+      "summary": "除读取工单外还读取关联规格，保留上游约定的测试边界。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 2,
+          "end": 2,
+          "requirement": "版本说明",
+          "explanation": "此条目标记 patch 版本变更，由 Changesets 在生成版本 PR 时汇总。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".changeset/implement-spec-delegate-debugging.md",
+      "summary": "编排整份规格的代理将调试也委派出去。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 2,
+          "end": 2,
+          "requirement": "版本说明",
+          "explanation": "此条目标记 patch 版本变更，由 Changesets 在生成版本 PR 时汇总。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".changeset/implement-spec-pr-body.md",
+      "summary": "草稿 PR 转为可审查之前重写正文。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 2,
+          "end": 2,
+          "requirement": "版本说明",
+          "explanation": "此条目标记 patch 版本变更，由 Changesets 在生成版本 PR 时汇总。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".changeset/implement-spec-review-reports.md",
+      "summary": "在 PR 转为可审查之前附上审查报告。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 2,
+          "end": 2,
+          "requirement": "版本说明",
+          "explanation": "此条目标记 patch 版本变更，由 Changesets 在生成版本 PR 时汇总。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".changeset/implementer-fresh-per-ticket.md",
+      "summary": "每张工单以及最终修正均由新上下文的实现代理处理。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 2,
+          "end": 2,
+          "requirement": "版本说明",
+          "explanation": "此条目标记 patch 版本变更，由 Changesets 在生成版本 PR 时汇总。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".changeset/marketplace-version.md",
+      "summary": "把版本号同步到市场索引，使客户端可比较发行版本。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 2,
+          "end": 2,
+          "requirement": "版本说明",
+          "explanation": "此条目标记 patch 版本变更，由 Changesets 在生成版本 PR 时汇总。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".changeset/perfect-docs-quick-start.md",
+      "summary": "每种使用模式都提供从导航可直接进入的快速入门。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 2,
+          "end": 2,
+          "requirement": "版本说明",
+          "explanation": "此条目标记 patch 版本变更，由 Changesets 在生成版本 PR 时汇总。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".changeset/perfect-docs-skill.md",
+      "summary": "引入试验性文档设计技能，明确学习、指南、参考等不同材料的职责。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 2,
+          "end": 2,
+          "requirement": "版本说明",
+          "explanation": "此条目标记 patch 版本变更，由 Changesets 在生成版本 PR 时汇总。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".changeset/prototype-read-branch-file.md",
+      "summary": "制作原型前阅读对应的逻辑或界面指南。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 2,
+          "end": 2,
+          "requirement": "版本说明",
+          "explanation": "此条目标记 patch 版本变更，由 Changesets 在生成版本 PR 时汇总。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".changeset/retro-style-guide-scope.md",
+      "summary": "把面向代理的写作规范限定在指导文件，给用户的复盘保留自然表达。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 2,
+          "end": 2,
+          "requirement": "版本说明",
+          "explanation": "此条目标记 patch 版本变更，由 Changesets 在生成版本 PR 时汇总。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".changeset/setup-bounded-contexts.md",
+      "summary": "检测到多个限界上下文时提供词汇表地图。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 2,
+          "end": 2,
+          "requirement": "版本说明",
+          "explanation": "此条目标记 patch 版本变更，由 Changesets 在生成版本 PR 时汇总。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".changeset/setup-drop-dont-raise-it.md",
+      "summary": "调整设置技能的一句措辞，保持工作流程一致。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 2,
+          "end": 2,
+          "requirement": "版本说明",
+          "explanation": "此条目标记 patch 版本变更，由 Changesets 在生成版本 PR 时汇总。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".changeset/setup-drop-skill-list.md",
+      "summary": "移除安装流程结尾基于猜测列出的下游技能名单。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 2,
+          "end": 2,
+          "requirement": "版本说明",
+          "explanation": "此条目标记 patch 版本变更，由 Changesets 在生成版本 PR 时汇总。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".changeset/setup-gitlab-merge-requests.md",
+      "summary": "在 GitLab 项目中提示用 pr 技能编写合并请求说明。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 2,
+          "end": 2,
+          "requirement": "版本说明",
+          "explanation": "此条目标记 patch 版本变更，由 Changesets 在生成版本 PR 时汇总。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".changeset/software-factory-frontmatter.md",
+      "summary": "为描述加引号，使严格的 YAML 解析器能正确读取冒号。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 2,
+          "end": 2,
+          "requirement": "版本说明",
+          "explanation": "此条目标记 patch 版本变更，由 Changesets 在生成版本 PR 时汇总。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".changeset/software-factory-skill.md",
+      "summary": "增加用于设计软件工厂的试验性术语参考。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 2,
+          "end": 2,
+          "requirement": "版本说明",
+          "explanation": "此条目标记 patch 版本变更，由 Changesets 在生成版本 PR 时汇总。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".changeset/teach-remove-glossary-format.md",
+      "summary": "删除教学技能中没有被引用的词汇表模板。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 2,
+          "end": 2,
+          "requirement": "版本说明",
+          "explanation": "此条目标记 patch 版本变更，由 Changesets 在生成版本 PR 时汇总。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".changeset/to-tickets-optional-parent.md",
+      "summary": "允许从独立规格或会话生成没有父工单的任务。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 2,
+          "end": 2,
+          "requirement": "版本说明",
+          "explanation": "此条目标记 patch 版本变更，由 Changesets 在生成版本 PR 时汇总。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".changeset/to-tickets-parent-title.md",
+      "summary": "在父工单引用前写明标题，读者无需点击即可理解归属。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 2,
+          "end": 2,
+          "requirement": "版本说明",
+          "explanation": "此条目标记 patch 版本变更，由 Changesets 在生成版本 PR 时汇总。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".changeset/wayfinder-frontier-sub-issues.md",
+      "summary": "从子工单接口获取决策地图的候选任务，避免普通问题列表的范围与分页限制。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 2,
+          "end": 2,
+          "requirement": "版本说明",
+          "explanation": "此条目标记 patch 版本变更，由 Changesets 在生成版本 PR 时汇总。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".changeset/wayfinder-prototype-tickets.md",
+      "summary": "让探索性原型工单遵循 prototype 的具体指引。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 2,
+          "end": 2,
+          "requirement": "版本说明",
+          "explanation": "此条目标记 patch 版本变更，由 Changesets 在生成版本 PR 时汇总。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".changeset/wizard-tput-dim.md",
+      "summary": "允许终端不支持淡色显示时继续运行向导。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 2,
+          "end": 2,
+          "requirement": "版本说明",
+          "explanation": "此条目标记 patch 版本变更，由 Changesets 在生成版本 PR 时汇总。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".claude-plugin/marketplace.json",
+      "summary": "市场索引把插件名指向仓库根目录，并记录客户端比较更新时使用的版本号。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "市场索引把插件名指向仓库根目录，并记录客户端比较更新时使用的版本号。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".claude-plugin/plugin.json",
+      "summary": "插件发布清单。skills 数组枚举正式分发的目录，当前与 engineering 和 productivity 下的 27 个技能逐项一致。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 20,
+          "end": 24,
+          "requirement": "实际分发范围",
+          "explanation": "该数组枚举插件包含的技能目录。逐项比对得到工程 20 项、生产力 7 项，和两个正式目录完全一致。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug.yml",
+      "summary": "收集缺陷报告所需的事实，并预置 bug 和 needs-triage 标签。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "收集缺陷报告所需的事实，并预置 bug 和 needs-triage 标签。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "summary": "关闭空白 issue 入口，并把咨询、新技能提议等请求导向相应讨论区或范围说明。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "关闭空白 issue 入口，并把咨询、新技能提议等请求导向相应讨论区或范围说明。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/idea.yml",
+      "summary": "收集现有技能的改进建议，并预置 enhancement 和 needs-triage 标签。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "收集现有技能的改进建议，并预置 enhancement 和 needs-triage 标签。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".github/workflows/check.yml",
+      "summary": "在 PR 和 main 分支推送时安装依赖并检查技能头部。本工作流没有比对插件成员、文档内容或调用策略。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "在 PR 和 main 分支推送时安装依赖并检查技能头部。本工作流没有比对插件成员、文档内容或调用策略。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".github/workflows/needs-info.yml",
+      "summary": "定时处理 needs-info 工单。设置 14 天无回复关闭期限，并使恢复活跃的工单返回 needs-triage。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "定时处理 needs-info 工单。设置 14 天无回复关闭期限，并使恢复活跃的工单返回 needs-triage。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".github/workflows/release.yml",
+      "summary": "main 更新后由 Changesets 创建或更新版本 PR，并在发布环节运行标签命令。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 29,
+          "end": 35,
+          "requirement": "生成版本提交和标签",
+          "explanation": "Changesets 调用 npm run version 汇总条目并更新清单。发布命令为 changeset tag，创建 Git 标签。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".github/workflows/triage-label.yml",
+      "summary": "新 issue 打开时用 GitHub CLI 添加 needs-triage，使绕过表单创建的 issue 也进入待分类队列。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "新 issue 打开时用 GitHub CLI 添加 needs-triage，使绕过表单创建的 issue 也进入待分类队列。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".gitignore",
+      "summary": "列出 node_modules 和 .claude，使 Git 默认跳过本地依赖与客户端目录。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "列出 node_modules 和 .claude，使 Git 默认跳过本地依赖与客户端目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".out-of-scope/frozen-misc-skills.md",
+      "summary": "misc 技能冻结维护，给出了这样处理缺陷和提议的理由。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "misc 技能冻结维护，给出了这样处理缺陷和提议的理由。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".out-of-scope/harness-name-collisions.md",
+      "summary": "记录技能名与客户端内建命令冲突时的命名取舍。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "记录技能名与客户端内建命令冲突时的命名取舍。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".out-of-scope/lazy-load-writing-for-agents.md",
+      "summary": "记录评审代理写作时如何取舍写作指引的加载时机。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "记录评审代理写作时如何取舍写作指引的加载时机。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".out-of-scope/mainstream-issue-trackers-only.md",
+      "summary": "设置技能自带 GitHub、GitLab 和本地 Markdown 三种工单模板。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "设置技能自带 GitHub、GitLab 和本地 Markdown 三种工单模板。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".out-of-scope/native-question-tool.md",
+      "summary": "记录访谈是否应依赖客户端原生提问工具的决定。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "记录访谈是否应依赖客户端原生提问工具的决定。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".out-of-scope/new-skills.md",
+      "summary": "记录新技能提议的接收边界及其讨论渠道。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "记录新技能提议的接收边界及其讨论渠道。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".out-of-scope/question-limits.md",
+      "summary": "说明访谈中如何决定提问数量，以及为何没有统一的数量上限。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "说明访谈中如何决定提问数量，以及为何没有统一的数量上限。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".out-of-scope/setup-skill-verify-mode.md",
+      "summary": "记录是否给设置技能增加独立验证模式的既有决定。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "记录是否给设置技能增加独立验证模式的既有决定。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": ".out-of-scope/subagent-recursion.md",
+      "summary": "把代理嵌套深度和可访问工具交给执行环境控制。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "把代理嵌套深度和可访问工具交给执行环境控制。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "AGENTS.md",
+      "summary": "此 Git 条目是指向 CLAUDE.md 的符号链接。打开目标文件即可阅读实际的维护约定。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "此 Git 条目是指向 CLAUDE.md 的符号链接。打开目标文件即可阅读实际的维护约定。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "CHANGELOG.md",
+      "summary": "按已发布版本查阅对用户有影响的改动。待合并的版本说明另存放在 .changeset/。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "按已发布版本查阅对用户有影响的改动。待合并的版本说明另存放在 .changeset/。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "CLAUDE.md",
+      "summary": "规定技能的目录、展示方式、调用策略与发布边界。修改正式技能时，维护者还要同步文档与路由说明。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "规定技能的目录、展示方式、调用策略与发布边界。修改正式技能时，维护者还要同步文档与路由说明。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "summary": "向贡献者解释怎样提交问题或改动，以及维护者需要哪些信息来判断请求。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "向贡献者解释怎样提交问题或改动，以及维护者需要哪些信息来判断请求。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "GLOSSARY.md",
+      "summary": "统一仓库讨论工程工作流时使用的术语，供技能、文档和维护决策相互参照。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "统一仓库讨论工程工作流时使用的术语，供技能、文档和维护决策相互参照。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "LICENSE",
+      "summary": "MIT 许可证规定复制、使用和再分发源码时应保留的版权与许可声明。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "MIT 许可证规定复制、使用和再分发源码时应保留的版权与许可声明。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "README.md",
+      "summary": "用户入口。先选适合当前客户端的安装方式，再看配置步骤与两类正式技能目录。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 99,
+          "end": 105,
+          "requirement": "项目配置",
+          "explanation": "安装提供技能入口；setup 另外记录当前项目的工单系统、标签和领域文档位置。",
+          "inferred": false
+        },
+        {
+          "side": "new",
+          "start": 209,
+          "end": 219,
+          "requirement": "正式目录",
+          "explanation": "这里开始按用途与触发方式列出插件成员。清单、入口与用户文档分别解决分发、执行与使用说明三个问题。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "SCOPE.md",
+      "summary": "维护者按问题是否符合项目目标、涉及哪个技能目录，以及是否已有决定来判断是否接收请求。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "维护者按问题是否符合项目目标、涉及哪个技能目录，以及是否已有决定来判断是否接收请求。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "docs/agents/triage-labels.md",
+      "summary": "列出本仓库实际使用的分类标签，作为问题分流和维护流程的统一依据。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "列出本仓库实际使用的分类标签，作为问题分流和维护流程的统一依据。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "docs/engineering/ask-matt.md",
+      "summary": "ask-matt 的用户手册。根据当前问题选择技能。先查候选技能的指令，再决定是否需要澄清、做原型、拆票或直接实施。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 7,
+          "end": 7,
+          "requirement": "阅读入口",
+          "explanation": "从适用情境判断何时选用 ask-matt，具体执行步骤可在 skills/engineering/ask-matt/SKILL.md 核对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "docs/engineering/code-review.md",
+      "summary": "code-review 的用户手册。先定比较基线，再分别检查仓库工程标准和需求符合程度。审阅范围包括未提交工作；缺少规格会单独说明。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 7,
+          "end": 7,
+          "requirement": "阅读入口",
+          "explanation": "从适用情境判断何时选用 code-review，具体执行步骤可在 skills/engineering/code-review/SKILL.md 核对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "docs/engineering/codebase-design.md",
+      "summary": "codebase-design 的用户手册。提供接口、模块深度和测试边界的共同词汇，让设计评审可以讨论调用者得到什么，以及需要了解多少实现细节。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 7,
+          "end": 7,
+          "requirement": "阅读入口",
+          "explanation": "从适用情境判断何时选用 codebase-design，具体执行步骤可在 skills/engineering/codebase-design/SKILL.md 核对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "docs/engineering/diagnosing-bugs.md",
+      "summary": "diagnosing-bugs 的用户手册。先建立能观察故障的反馈循环，再缩小复现条件、提出假设、插入观测点，最后以回归测试检验修复。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 7,
+          "end": 7,
+          "requirement": "阅读入口",
+          "explanation": "从适用情境判断何时选用 diagnosing-bugs，具体执行步骤可在 skills/engineering/diagnosing-bugs/SKILL.md 核对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "docs/engineering/domain-modeling.md",
+      "summary": "domain-modeling 的用户手册。用项目实例检验术语，随讨论维护词汇表。对难以逆转的设计取舍，记录当时理由和适用条件。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 7,
+          "end": 7,
+          "requirement": "阅读入口",
+          "explanation": "从适用情境判断何时选用 domain-modeling，具体执行步骤可在 skills/engineering/domain-modeling/SKILL.md 核对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "docs/engineering/grill-with-docs.md",
+      "summary": "grill-with-docs 的用户手册。分别调用 grilling 和 domain-modeling。讨论中认定的术语与设计决定可以进入项目词汇表和 ADR。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 7,
+          "end": 7,
+          "requirement": "阅读入口",
+          "explanation": "从适用情境判断何时选用 grill-with-docs，具体执行步骤可在 skills/engineering/grill-with-docs/SKILL.md 核对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "docs/engineering/implement-spec.md",
+      "summary": "implement-spec 的用户手册。把整份规格的工单当作有依赖的任务图。就绪工单在各自的工作树实现，合到集成分支后再统一审查。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 7,
+          "end": 7,
+          "requirement": "阅读入口",
+          "explanation": "从适用情境判断何时选用 implement-spec，具体执行步骤可在 skills/engineering/implement-spec/SKILL.md 核对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "docs/engineering/implement.md",
+      "summary": "implement 的用户手册。读取任务和关联规格，按约定的接口使用 TDD，在当前分支提交实现，然后进行代码审查，再单独提交修正。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 39,
+          "end": 39,
+          "requirement": "文档与指令的差异",
+          "explanation": "这里写先审查再提交。当前 SKILL.md 第 15 至 17 行明确要求先提交、再审查、再提交修正。",
+          "inferred": false
+        },
+        {
+          "side": "new",
+          "start": 53,
+          "end": 53,
+          "requirement": "审查后的修正",
+          "explanation": "此处称技能不处理审查发现。执行指令则明确提到追加提交修正，两个入口给出的预期不同。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "docs/engineering/improve-codebase-architecture.md",
+      "summary": "improve-codebase-architecture 的用户手册。先调查可以简化调用方的模块边界，把候选项放进 HTML 报告，用户选中一项后再讨论设计。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 9,
+          "end": 9,
+          "requirement": "阅读入口",
+          "explanation": "从适用情境判断何时选用 improve-codebase-architecture，具体执行步骤可在 skills/engineering/improve-codebase-architecture/SKILL.md 核对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "docs/engineering/pr.md",
+      "summary": "pr 的用户手册。规定 PR 正文要回答什么变了、有什么前后证据，以及合并后影响多大、是否易于撤回。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 7,
+          "end": 7,
+          "requirement": "阅读入口",
+          "explanation": "从适用情境判断何时选用 pr，具体执行步骤可在 skills/engineering/pr/SKILL.md 核对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "docs/engineering/prototype.md",
+      "summary": "prototype 的用户手册。用可运行的原型回答一个具体设计问题。先选逻辑或界面分支，再读取对应指南，把试验结论带回原任务。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 7,
+          "end": 7,
+          "requirement": "阅读入口",
+          "explanation": "从适用情境判断何时选用 prototype，具体执行步骤可在 skills/engineering/prototype/SKILL.md 核对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "docs/engineering/research.md",
+      "summary": "research 的用户手册。让后台代理追到一手材料，逐条关联来源，将调查结果存入仓库已有的研究笔记位置。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 7,
+          "end": 7,
+          "requirement": "阅读入口",
+          "explanation": "从适用情境判断何时选用 research，具体执行步骤可在 skills/engineering/research/SKILL.md 核对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "docs/engineering/resolving-merge-conflicts.md",
+      "summary": "此页已归档。页首说明技能已在 v1.3.0 从插件移除，后文保留历史用法。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "此页已归档。页首说明技能已在 v1.3.0 从插件移除，后文保留历史用法。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "docs/engineering/retro.md",
+      "summary": "retro 的用户手册。回看会话记录，从导航、自动检查、编码规范和工具里找出能预防同类问题的改进，按严重程度汇报。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 7,
+          "end": 7,
+          "requirement": "阅读入口",
+          "explanation": "从适用情境判断何时选用 retro，具体执行步骤可在 skills/engineering/retro/SKILL.md 核对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "docs/engineering/setup-matt-pocock-skills.md",
+      "summary": "setup-matt-pocock-skills 的用户手册。调查目标仓库已有的工单系统、分类标签和领域文档位置，确认后写入供后续技能读取的项目指引。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 9,
+          "end": 9,
+          "requirement": "阅读入口",
+          "explanation": "从适用情境判断何时选用 setup-matt-pocock-skills，具体执行步骤可在 skills/engineering/setup-matt-pocock-skills/SKILL.md 核对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "docs/engineering/tdd.md",
+      "summary": "tdd 的用户手册。先用一个失败测试描述可观察行为，再写刚好让它通过的实现；测试通过后整理结构，继续下一个行为。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 7,
+          "end": 7,
+          "requirement": "阅读入口",
+          "explanation": "从适用情境判断何时选用 tdd，具体执行步骤可在 skills/engineering/tdd/SKILL.md 核对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "docs/engineering/to-spec.md",
+      "summary": "to-spec 的用户手册。把已有讨论写成规格。除了用户故事，还要约定从哪个接口测试，给后续实现保留可验证的边界。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 7,
+          "end": 7,
+          "requirement": "阅读入口",
+          "explanation": "从适用情境判断何时选用 to-spec，具体执行步骤可在 skills/engineering/to-spec/SKILL.md 核对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "docs/engineering/to-tickets.md",
+      "summary": "to-tickets 的用户手册。把规格拆成可单独验收的纵向任务，逐票写明阻塞关系。用户认可拆分后，再写入所配置的跟踪系统。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 7,
+          "end": 7,
+          "requirement": "阅读入口",
+          "explanation": "从适用情境判断何时选用 to-tickets，具体执行步骤可在 skills/engineering/to-tickets/SKILL.md 核对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "docs/engineering/triage.md",
+      "summary": "triage 的用户手册。核实外部 issue 或 PR 的主张，对照项目范围判断其可执行性，再决定补资料、交给人或交给代理处理。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 9,
+          "end": 9,
+          "requirement": "阅读入口",
+          "explanation": "从适用情境判断何时选用 triage，具体执行步骤可在 skills/engineering/triage/SKILL.md 核对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "docs/engineering/wayfinder.md",
+      "summary": "wayfinder 的用户手册。把跨会话仍不清晰的大项目拆成决策工单。先消除阻塞后续选择的不确定性，再将结论交给规格阶段。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 7,
+          "end": 7,
+          "requirement": "阅读入口",
+          "explanation": "从适用情境判断何时选用 wayfinder，具体执行步骤可在 skills/engineering/wayfinder/SKILL.md 核对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "docs/engineering/wizard.md",
+      "summary": "wizard 的用户手册。为需要人工完成的设置步骤生成交互式 Bash 向导，让用户逐项完成操作、输入参数并核对结果。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 7,
+          "end": 7,
+          "requirement": "阅读入口",
+          "explanation": "从适用情境判断何时选用 wizard，具体执行步骤可在 skills/engineering/wizard/SKILL.md 核对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "docs/productivity/grill-me.md",
+      "summary": "grill-me 的用户手册。把一次显式请求转交给 grilling，适合单纯梳理想法的访谈。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 7,
+          "end": 7,
+          "requirement": "阅读入口",
+          "explanation": "从适用情境判断何时选用 grill-me，具体执行步骤可在 skills/productivity/grill-me/SKILL.md 核对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "docs/productivity/grilling.md",
+      "summary": "grilling 的用户手册。分轮追问还会改变方案的决定。能从材料里核实的事实由代理先查，把需要人权衡的问题留给用户。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 7,
+          "end": 7,
+          "requirement": "阅读入口",
+          "explanation": "从适用情境判断何时选用 grilling，具体执行步骤可在 skills/productivity/grilling/SKILL.md 核对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "docs/productivity/handoff.md",
+      "summary": "handoff 的用户手册。把会话压缩为可交接的 Markdown 文档，记录时间和继续工作所需的线索，提醒接手者复核会变化的状态。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 7,
+          "end": 7,
+          "requirement": "阅读入口",
+          "explanation": "从适用情境判断何时选用 handoff，具体执行步骤可在 skills/productivity/handoff/SKILL.md 核对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "docs/productivity/teach.md",
+      "summary": "teach 的用户手册。用工作目录保存学习目标、进度和资源，按已有掌握程度选择练习，使教学可以跨会话继续。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 7,
+          "end": 7,
+          "requirement": "阅读入口",
+          "explanation": "从适用情境判断何时选用 teach，具体执行步骤可在 skills/productivity/teach/SKILL.md 核对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "docs/productivity/to-questionnaire.md",
+      "summary": "to-questionnaire 的用户手册。把依赖另一位知情人回答的决策整理成 Markdown 问卷，提供必要上下文和答题方式。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 7,
+          "end": 7,
+          "requirement": "阅读入口",
+          "explanation": "从适用情境判断何时选用 to-questionnaire，具体执行步骤可在 skills/productivity/to-questionnaire/SKILL.md 核对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "docs/productivity/wait-what.md",
+      "summary": "wait-what 的用户手册。当上一段解释难以理解时，补足缺失的背景，用仓库词汇表中的术语和更简单的表达重新说明。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 7,
+          "end": 7,
+          "requirement": "阅读入口",
+          "explanation": "从适用情境判断何时选用 wait-what，具体执行步骤可在 skills/productivity/wait-what/SKILL.md 核对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "docs/productivity/writing-for-agents.md",
+      "summary": "writing-for-agents 的用户手册。指导如何写代理会加载的说明，决定哪些指令常驻、哪些材料按需引用，以及怎样给出清晰的完成条件。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 9,
+          "end": 9,
+          "requirement": "阅读入口",
+          "explanation": "从适用情境判断何时选用 writing-for-agents，具体执行步骤可在 skills/productivity/writing-for-agents/SKILL.md 核对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "package-lock.json",
+      "summary": "锁定 npm 开发依赖的解析结果，供 CI 用 npm ci 安装同一组依赖。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "锁定 npm 开发依赖的解析结果，供 CI 用 npm ci 安装同一组依赖。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "package.json",
+      "summary": "维护工具的 npm 入口。version 先用 Changesets 计算版本，再把版本同步到两个插件清单。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "维护工具的 npm 入口。version 先用 Changesets 计算版本，再把版本同步到两个插件清单。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "scripts/check-frontmatter.mjs",
+      "summary": "递归解析技能头部 YAML。汇总缺少头部、重复键、缺少名称或描述等错误，并用退出码让 CI 失败。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 21,
+          "end": 35,
+          "requirement": "安装元数据",
+          "explanation": "用严格 YAML 解析并检查 name 与 description。这项检查不读取同目录中的 Codex 调用策略。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "scripts/link-skills.sh",
+      "summary": "维护者本地使用的链接脚本。遍历正式和试验技能，把每个目录链接到两个客户端的技能目录。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 25,
+          "end": 31,
+          "requirement": "本地试用范围",
+          "explanation": "跳过 misc 和 deprecated，保留 in-progress，因此本地链接得到的技能比正式插件多。",
+          "inferred": false
+        },
+        {
+          "side": "new",
+          "start": 52,
+          "end": 59,
+          "requirement": "同名路径会被替换",
+          "explanation": "已有同名路径且并非符号链接时会执行 rm -rf，然后创建链接。目标中自行维护的普通目录可能因此丢失。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "scripts/list-skills.sh",
+      "summary": "列出仓库中的 SKILL.md，排除 node_modules 并排序。列表包含非正式技能，所以总数会大于插件清单。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "列出仓库中的 SKILL.md，排除 node_modules 并排序。列表包含非正式技能，所以总数会大于插件清单。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "scripts/sync-plugin-version.mjs",
+      "summary": "读取 package.json 的版本，与两份清单比较。检查模式只报告差异，写入模式替换版本行并重新解析结果。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 13,
+          "end": 20,
+          "requirement": "版本来源",
+          "explanation": "以 package.json 为来源，分别读取插件清单顶层版本和市场首个插件条目的版本。",
+          "inferred": false
+        },
+        {
+          "side": "new",
+          "start": 32,
+          "end": 46,
+          "requirement": "只读检查与写入",
+          "explanation": "检查模式收集差异并返回失败；写入模式修改版本行，然后重新解析验证目标字段。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/deprecated/README.md",
+      "summary": "退役分类目前为空。已移除技能的去向由版本说明记录。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "退役分类目前为空。已移除技能的去向由版本说明记录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/README.md",
+      "summary": "20 个工程技能，涵盖需求澄清、拆票、实施、调试和审阅。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "20 个工程技能，涵盖需求澄清、拆票、实施、调试和审阅。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/ask-matt/PHASE-BOUNDARIES.md",
+      "summary": "按决策顺序选择继续会话、清空、交接、拆出子任务或压缩上下文。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "按决策顺序选择继续会话、清空、交接、拆出子任务或压缩上下文。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/ask-matt/SKILL.md",
+      "summary": "根据当前问题选择技能。先查候选技能的指令，再决定是否需要澄清、做原型、拆票或直接实施。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 19,
+          "end": 22,
+          "requirement": "澄清需求",
+          "explanation": "在项目目录中的访谈可以保留术语与决定。仍需运行证据时，先做原型再带回结论。",
+          "inferred": false
+        },
+        {
+          "side": "new",
+          "start": 24,
+          "end": 30,
+          "requirement": "按实施范围选入口",
+          "explanation": "一张票可交给 implement；整份规格可由 implement-spec 按依赖安排多个工作树，最后审查集成结果。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/ask-matt/agents/openai.yaml",
+      "summary": "定义 ask-matt 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 5,
+          "end": 5,
+          "requirement": "客户端策略",
+          "explanation": "策略显式关闭隐式调用，和同目录 SKILL.md 的触发声明配对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/code-review/SKILL.md",
+      "summary": "先定比较基线，再分别检查仓库工程标准和需求符合程度。审阅范围包括未提交工作；缺少规格会单独说明。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 17,
+          "end": 23,
+          "requirement": "定义比较范围",
+          "explanation": "已跟踪文件与比较基点做差异分析；未跟踪文件另行枚举，以免漏掉正在编写的新文件。",
+          "inferred": false
+        },
+        {
+          "side": "new",
+          "start": 58,
+          "end": 65,
+          "requirement": "拆开两项判断",
+          "explanation": "一个审查方向检查工程规范，另一个回到原始需求检查实现；缺少某类依据应在对应结果中说明。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/code-review/agents/openai.yaml",
+      "summary": "定义 code-review 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "选择器文案",
+          "explanation": "interface 提供展示文案。本文件没有关闭隐式调用的策略，模型可根据技能描述选择入口。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/codebase-design/DEEPENING.md",
+      "summary": "用模块边界的调整将实现细节收回接口内部，评估调用方能否因此简化。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "用模块边界的调整将实现细节收回接口内部，评估调用方能否因此简化。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/codebase-design/DESIGN-IT-TWICE.md",
+      "summary": "针对同一个模块形成不同的接口方案，再比较各自约束与取舍。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "针对同一个模块形成不同的接口方案，再比较各自约束与取舍。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/codebase-design/SKILL.md",
+      "summary": "提供接口、模块深度和测试边界的共同词汇，让设计评审可以讨论调用者得到什么，以及需要了解多少实现细节。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 3,
+          "requirement": "调用方式",
+          "explanation": "描述同时供用户选择和模型判断何时调用。该技能源文件位于正式工程目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/codebase-design/agents/openai.yaml",
+      "summary": "定义 codebase-design 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "选择器文案",
+          "explanation": "interface 提供展示文案。本文件没有关闭隐式调用的策略，模型可根据技能描述选择入口。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/diagnosing-bugs/SKILL.md",
+      "summary": "先建立能观察故障的反馈循环，再缩小复现条件、提出假设、插入观测点，最后以回归测试检验修复。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 3,
+          "requirement": "调用方式",
+          "explanation": "描述同时供用户选择和模型判断何时调用。该技能源文件位于正式工程目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/diagnosing-bugs/agents/openai.yaml",
+      "summary": "定义 diagnosing-bugs 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "选择器文案",
+          "explanation": "interface 提供展示文案。本文件没有关闭隐式调用的策略，模型可根据技能描述选择入口。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/diagnosing-bugs/scripts/hitl-loop.template.sh",
+      "summary": "把人工复现步骤和观察结果组织成可以重复执行的故障反馈循环。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "把人工复现步骤和观察结果组织成可以重复执行的故障反馈循环。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/domain-modeling/ADR-FORMAT.md",
+      "summary": "定义如何记录设计决定、背景、理由及后续取代关系。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "定义如何记录设计决定、背景、理由及后续取代关系。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/domain-modeling/GLOSSARY-FORMAT.md",
+      "summary": "规定领域术语的写法和相互引用，使同一概念在项目中保持同名。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "规定领域术语的写法和相互引用，使同一概念在项目中保持同名。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/domain-modeling/SKILL.md",
+      "summary": "用项目实例检验术语，随讨论维护词汇表。对难以逆转的设计取舍，记录当时理由和适用条件。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 3,
+          "requirement": "调用方式",
+          "explanation": "描述同时供用户选择和模型判断何时调用。该技能源文件位于正式工程目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/domain-modeling/agents/openai.yaml",
+      "summary": "定义 domain-modeling 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "选择器文案",
+          "explanation": "interface 提供展示文案。本文件没有关闭隐式调用的策略，模型可根据技能描述选择入口。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/grill-with-docs/SKILL.md",
+      "summary": "分别调用 grilling 和 domain-modeling。讨论中认定的术语与设计决定可以进入项目词汇表和 ADR。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 3,
+          "requirement": "调用方式",
+          "explanation": "Claude Code 侧声明由用户显式点名。该技能源文件位于正式工程目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/grill-with-docs/agents/openai.yaml",
+      "summary": "定义 grill-with-docs 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 5,
+          "end": 5,
+          "requirement": "客户端策略",
+          "explanation": "策略显式关闭隐式调用，和同目录 SKILL.md 的触发声明配对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/implement-spec/SKILL.md",
+      "summary": "把整份规格的工单当作有依赖的任务图。就绪工单在各自的工作树实现，合到集成分支后再统一审查。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 11,
+          "end": 17,
+          "requirement": "读出就绪任务",
+          "explanation": "每个工单的阻塞关系决定何时可开始。主代理保留依赖与上下文指针，执行代理各自读取所需材料。",
+          "inferred": false
+        },
+        {
+          "side": "new",
+          "start": 30,
+          "end": 39,
+          "requirement": "隔离实现并集成",
+          "explanation": "单票在独立工作树内实现，先对齐集成分支，合并后再计算有哪些工单已可开始。",
+          "inferred": false,
+          "pseudocode": "读取工单及其依赖\n当仍有可开工的工单\n  在独立工作树实现就绪工单\n  合并已完成的工作\n  更新可开工集合\n全部完成后审查集成分支"
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/implement-spec/agents/openai.yaml",
+      "summary": "定义 implement-spec 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 5,
+          "end": 5,
+          "requirement": "客户端策略",
+          "explanation": "策略显式关闭隐式调用，和同目录 SKILL.md 的触发声明配对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/implement/SKILL.md",
+      "summary": "读取任务和关联规格，按约定的接口使用 TDD，在当前分支提交实现，然后进行代码审查，再单独提交修正。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 9,
+          "end": 11,
+          "requirement": "保留上游决定",
+          "explanation": "同时取工单与规格，才能沿用规格约定的测试位置。",
+          "inferred": false
+        },
+        {
+          "side": "new",
+          "start": 15,
+          "end": 17,
+          "requirement": "提交与审查顺序",
+          "explanation": "先将实现提交到当前分支，再调用 code-review，并追加提交修正。用户文档 docs/engineering/implement.md 第 39 行描述了相反顺序。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/implement/agents/openai.yaml",
+      "summary": "定义 implement 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 5,
+          "end": 5,
+          "requirement": "客户端策略",
+          "explanation": "策略显式关闭隐式调用，和同目录 SKILL.md 的触发声明配对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/improve-codebase-architecture/HTML-REPORT.md",
+      "summary": "规定架构调查报告如何展示候选模块边界，供用户选择要深入讨论的一项。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "规定架构调查报告如何展示候选模块边界，供用户选择要深入讨论的一项。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/improve-codebase-architecture/SKILL.md",
+      "summary": "先调查可以简化调用方的模块边界，把候选项放进 HTML 报告，用户选中一项后再讨论设计。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 3,
+          "requirement": "调用方式",
+          "explanation": "Claude Code 侧声明由用户显式点名。该技能源文件位于正式工程目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/improve-codebase-architecture/agents/openai.yaml",
+      "summary": "定义 improve-codebase-architecture 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 5,
+          "end": 5,
+          "requirement": "客户端策略",
+          "explanation": "策略显式关闭隐式调用，和同目录 SKILL.md 的触发声明配对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/pr/CREDITS.md",
+      "summary": "记录 PR 写作方法所参考的来源。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "记录 PR 写作方法所参考的来源。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/pr/SKILL.md",
+      "summary": "规定 PR 正文要回答什么变了、有什么前后证据，以及合并后影响多大、是否易于撤回。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 3,
+          "requirement": "调用方式",
+          "explanation": "描述同时供用户选择和模型判断何时调用。该技能源文件位于正式工程目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/pr/agents/openai.yaml",
+      "summary": "定义 pr 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "选择器文案",
+          "explanation": "interface 提供展示文案。本文件没有关闭隐式调用的策略，模型可根据技能描述选择入口。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/prototype/LOGIC.md",
+      "summary": "给需要验证状态或业务逻辑的原型提供实现和演示指引。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "给需要验证状态或业务逻辑的原型提供实现和演示指引。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/prototype/SKILL.md",
+      "summary": "用可运行的原型回答一个具体设计问题。先选逻辑或界面分支，再读取对应指南，把试验结论带回原任务。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 3,
+          "requirement": "调用方式",
+          "explanation": "描述同时供用户选择和模型判断何时调用。该技能源文件位于正式工程目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/prototype/UI.md",
+      "summary": "给需要比较界面方向的原型规定变体及展示方式。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "给需要比较界面方向的原型规定变体及展示方式。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/prototype/agents/openai.yaml",
+      "summary": "定义 prototype 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "选择器文案",
+          "explanation": "interface 提供展示文案。本文件没有关闭隐式调用的策略，模型可根据技能描述选择入口。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/research/SKILL.md",
+      "summary": "让后台代理追到一手材料，逐条关联来源，将调查结果存入仓库已有的研究笔记位置。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 3,
+          "requirement": "调用方式",
+          "explanation": "描述同时供用户选择和模型判断何时调用。该技能源文件位于正式工程目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/research/agents/openai.yaml",
+      "summary": "定义 research 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "选择器文案",
+          "explanation": "interface 提供展示文案。本文件没有关闭隐式调用的策略，模型可根据技能描述选择入口。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/retro/SKILL.md",
+      "summary": "回看会话记录，从导航、自动检查、编码规范和工具里找出能预防同类问题的改进，按严重程度汇报。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 3,
+          "requirement": "调用方式",
+          "explanation": "Claude Code 侧声明由用户显式点名。该技能源文件位于正式工程目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/retro/agents/openai.yaml",
+      "summary": "定义 retro 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 5,
+          "end": 5,
+          "requirement": "客户端策略",
+          "explanation": "策略显式关闭隐式调用，和同目录 SKILL.md 的触发声明配对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
+      "summary": "调查目标仓库已有的工单系统、分类标签和领域文档位置，确认后写入供后续技能读取的项目指引。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 3,
+          "requirement": "调用方式",
+          "explanation": "Claude Code 侧声明由用户显式点名。该技能源文件位于正式工程目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/setup-matt-pocock-skills/agents/openai.yaml",
+      "summary": "定义 setup-matt-pocock-skills 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 5,
+          "end": 5,
+          "requirement": "客户端策略",
+          "explanation": "策略显式关闭隐式调用，和同目录 SKILL.md 的触发声明配对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/setup-matt-pocock-skills/domain.md",
+      "summary": "项目初始化时确定领域词汇表、上下文地图和决策记录的位置。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "项目初始化时确定领域词汇表、上下文地图和决策记录的位置。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/setup-matt-pocock-skills/issue-tracker-github.md",
+      "summary": "规定 GitHub Issues 中读写工单、表达父子关系和查找可处理任务的方式。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "规定 GitHub Issues 中读写工单、表达父子关系和查找可处理任务的方式。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/setup-matt-pocock-skills/issue-tracker-gitlab.md",
+      "summary": "规定 GitLab 工单与合并请求如何承载项目工作流。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "规定 GitLab 工单与合并请求如何承载项目工作流。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/setup-matt-pocock-skills/issue-tracker-local.md",
+      "summary": "用本地 Markdown 表达任务、状态和依赖，适用于没有远程跟踪平台的项目。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "用本地 Markdown 表达任务、状态和依赖，适用于没有远程跟踪平台的项目。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/setup-matt-pocock-skills/triage-labels.md",
+      "summary": "定义初始化目标项目时采用的分类标签与角色。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "定义初始化目标项目时采用的分类标签与角色。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/tdd/SKILL.md",
+      "summary": "先用一个失败测试描述可观察行为，再写刚好让它通过的实现；测试通过后整理结构，继续下一个行为。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 3,
+          "requirement": "调用方式",
+          "explanation": "描述同时供用户选择和模型判断何时调用。该技能源文件位于正式工程目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/tdd/agents/openai.yaml",
+      "summary": "定义 tdd 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "选择器文案",
+          "explanation": "interface 提供展示文案。本文件没有关闭隐式调用的策略，模型可根据技能描述选择入口。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/tdd/mocking.md",
+      "summary": "指导在外部依赖边界替换对象，避免测试与内部调用顺序绑定。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "指导在外部依赖边界替换对象，避免测试与内部调用顺序绑定。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/tdd/tests.md",
+      "summary": "以可观察行为评估测试质量，让内部重构不必重写断言。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "以可观察行为评估测试质量，让内部重构不必重写断言。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/to-spec/SKILL.md",
+      "summary": "把已有讨论写成规格。除了用户故事，还要约定从哪个接口测试，给后续实现保留可验证的边界。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 3,
+          "requirement": "调用方式",
+          "explanation": "Claude Code 侧声明由用户显式点名。该技能源文件位于正式工程目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/to-spec/agents/openai.yaml",
+      "summary": "定义 to-spec 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 5,
+          "end": 5,
+          "requirement": "客户端策略",
+          "explanation": "策略显式关闭隐式调用，和同目录 SKILL.md 的触发声明配对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/to-tickets/SKILL.md",
+      "summary": "把规格拆成可单独验收的纵向任务，逐票写明阻塞关系。用户认可拆分后，再写入所配置的跟踪系统。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 25,
+          "end": 35,
+          "requirement": "独立验收工单",
+          "explanation": "每张票应能展示一条端到端行为；票间建立真正限制开工的依赖关系。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/to-tickets/agents/openai.yaml",
+      "summary": "定义 to-tickets 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 5,
+          "end": 5,
+          "requirement": "客户端策略",
+          "explanation": "策略显式关闭隐式调用，和同目录 SKILL.md 的触发声明配对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/triage/AGENT-BRIEF.md",
+      "summary": "为可以交给代理实现的工单整理背景、范围和验收信息。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "为可以交给代理实现的工单整理背景、范围和验收信息。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/triage/OUT-OF-SCOPE.md",
+      "summary": "指引维护者在分流时查阅既有的范围决定。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "指引维护者在分流时查阅既有的范围决定。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/triage/SKILL.md",
+      "summary": "核实外部 issue 或 PR 的主张，对照项目范围判断其可执行性，再决定补资料、交给人或交给代理处理。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 3,
+          "requirement": "调用方式",
+          "explanation": "Claude Code 侧声明由用户显式点名。该技能源文件位于正式工程目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/triage/agents/openai.yaml",
+      "summary": "定义 triage 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 5,
+          "end": 5,
+          "requirement": "客户端策略",
+          "explanation": "策略显式关闭隐式调用，和同目录 SKILL.md 的触发声明配对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/wayfinder/SKILL.md",
+      "summary": "把跨会话仍不清晰的大项目拆成决策工单。先消除阻塞后续选择的不确定性，再将结论交给规格阶段。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 3,
+          "requirement": "调用方式",
+          "explanation": "Claude Code 侧声明由用户显式点名。该技能源文件位于正式工程目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/wayfinder/agents/openai.yaml",
+      "summary": "定义 wayfinder 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 5,
+          "end": 5,
+          "requirement": "客户端策略",
+          "explanation": "策略显式关闭隐式调用，和同目录 SKILL.md 的触发声明配对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/wizard/SKILL.md",
+      "summary": "为需要人工完成的设置步骤生成交互式 Bash 向导，让用户逐项完成操作、输入参数并核对结果。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 3,
+          "requirement": "调用方式",
+          "explanation": "描述同时供用户选择和模型判断何时调用。该技能源文件位于正式工程目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/wizard/agents/openai.yaml",
+      "summary": "定义 wizard 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "选择器文案",
+          "explanation": "interface 提供展示文案。本文件没有关闭隐式调用的策略，模型可根据技能描述选择入口。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/engineering/wizard/template.sh",
+      "summary": "为人工向导提供步骤显示、输入读取、环境文件写入及 GitHub 配置函数；具体业务步骤填在文件末尾。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "为人工向导提供步骤显示、输入读取、环境文件写入及 GitHub 配置函数；具体业务步骤填在文件末尾。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/in-progress/README.md",
+      "summary": "9 个公开试验技能，供试用和反馈。维护者的链接脚本包含这些目录。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "9 个公开试验技能，供试用和反馈。维护者的链接脚本包含这些目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/in-progress/chief-of-staff/SKILL.md",
+      "summary": "委派具体工作并记录会影响下次执行的经验。通过已存在的共享 wiki 和带日期的记录延续上下文。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 3,
+          "requirement": "调用方式",
+          "explanation": "Claude Code 侧声明由用户显式点名。该技能源文件位于公开试验目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/in-progress/chief-of-staff/agents/openai.yaml",
+      "summary": "定义 chief-of-staff 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 5,
+          "end": 5,
+          "requirement": "客户端策略",
+          "explanation": "策略显式关闭隐式调用，和同目录 SKILL.md 的触发声明配对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/in-progress/claude-handoff/SKILL.md",
+      "summary": "整理当前会话，然后借助 Claude 后台会话立即接手工作；执行环境需要具备相应 CLI。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 3,
+          "requirement": "调用方式",
+          "explanation": "Claude Code 侧声明由用户显式点名。该技能源文件位于公开试验目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/in-progress/claude-handoff/agents/openai.yaml",
+      "summary": "定义 claude-handoff 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 5,
+          "end": 5,
+          "requirement": "客户端策略",
+          "explanation": "策略显式关闭隐式调用，和同目录 SKILL.md 的触发声明配对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/in-progress/loop-me/SKILL.md",
+      "summary": "通过跨会话访谈把工作流程细化到可实现，使用当前目录保存讨论的状态和决定。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 3,
+          "requirement": "调用方式",
+          "explanation": "Claude Code 侧声明由用户显式点名。该技能源文件位于公开试验目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/in-progress/loop-me/agents/openai.yaml",
+      "summary": "定义 loop-me 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 5,
+          "end": 5,
+          "requirement": "客户端策略",
+          "explanation": "策略显式关闭隐式调用，和同目录 SKILL.md 的触发声明配对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/in-progress/perfect-docs/SKILL.md",
+      "summary": "区分入门、学习、操作指南与参考资料，规定知识归属、示例校验和交叉链接，减少读者反复寻找同一信息。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 3,
+          "requirement": "调用方式",
+          "explanation": "描述同时供用户选择和模型判断何时调用。该技能源文件位于公开试验目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/in-progress/perfect-docs/agents/openai.yaml",
+      "summary": "定义 perfect-docs 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "选择器文案",
+          "explanation": "interface 提供展示文案。本文件没有关闭隐式调用的策略，模型可根据技能描述选择入口。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/in-progress/perfect-docs/examples.md",
+      "summary": "规定文档中的代码示例如何对照实际源码验证。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "规定文档中的代码示例如何对照实际源码验证。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/in-progress/perfect-docs/guides.md",
+      "summary": "规定任务型指南如何从用户目标组织可执行步骤。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "规定任务型指南如何从用户目标组织可执行步骤。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/in-progress/perfect-docs/learn.md",
+      "summary": "按概念依赖安排学习材料，让读者先获得后续章节的必要知识。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "按概念依赖安排学习材料，让读者先获得后续章节的必要知识。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/in-progress/perfect-docs/links.md",
+      "summary": "规定跨页链接、术语跳转及文档迁移时的重定向。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "规定跨页链接、术语跳转及文档迁移时的重定向。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/in-progress/perfect-docs/reference.md",
+      "summary": "规定参考资料如何覆盖库的公开接口。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "规定参考资料如何覆盖库的公开接口。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/in-progress/perfect-docs/style.md",
+      "summary": "为同一套文档的表达和排版设定统一约定。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "为同一套文档的表达和排版设定统一约定。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/in-progress/setup-ts-deep-modules/SKILL.md",
+      "summary": "用 dependency-cruiser 把 TypeScript 模块的公开入口写成依赖规则，使越界引用可在检查阶段发现。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 3,
+          "requirement": "调用方式",
+          "explanation": "Claude Code 侧声明由用户显式点名。该技能源文件位于公开试验目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/in-progress/setup-ts-deep-modules/agents/openai.yaml",
+      "summary": "定义 setup-ts-deep-modules 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 5,
+          "end": 5,
+          "requirement": "客户端策略",
+          "explanation": "策略显式关闭隐式调用，和同目录 SKILL.md 的触发声明配对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/in-progress/setup-ts-deep-modules/dependency-cruiser.config.cjs",
+      "summary": "提供可调整的依赖规则，限制跨包引用、测试入口及循环依赖。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "提供可调整的依赖规则，限制跨包引用、测试入口及循环依赖。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/in-progress/software-factory/EXAMPLE-TASKS.md",
+      "summary": "按用途列举软件工厂任务，将任务类型和单次运行区分开来。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "按用途列举软件工厂任务，将任务类型和单次运行区分开来。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/in-progress/software-factory/GIT-HOSTS.md",
+      "summary": "比较软件工厂可对接的代码托管服务及集成位置。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "比较软件工厂可对接的代码托管服务及集成位置。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/in-progress/software-factory/OBSERVABILITY-PLATFORMS.md",
+      "summary": "列举用于观察运行记录和追查异常的服务。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "列举用于观察运行记录和追查异常的服务。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/in-progress/software-factory/RUNNERS.md",
+      "summary": "梳理执行软件工厂任务的运行环境。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "梳理执行软件工厂任务的运行环境。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/in-progress/software-factory/SKILL.md",
+      "summary": "定义任务、运行、执行环境及配套服务的词汇，供设计软件工厂时统一描述各对象之间的关系。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 2,
+          "end": 5,
+          "requirement": "显式触发声明",
+          "explanation": "这里声明只允许人工触发。该目录缺少仓库调用规范所要求的 agents/openai.yaml，因而无法从仓库配置核实 Codex 端具备对应限制。此项未在客户端实测。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/in-progress/software-factory/TICKET-TRACKERS.md",
+      "summary": "梳理软件工厂可对接的工单服务。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "梳理软件工厂可对接的工单服务。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/in-progress/writing-beats/SKILL.md",
+      "summary": "从材料中选一个起点，逐段讨论文章下一步要怎样推进，直到自然收束。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 3,
+          "requirement": "调用方式",
+          "explanation": "Claude Code 侧声明由用户显式点名。该技能源文件位于公开试验目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/in-progress/writing-beats/agents/openai.yaml",
+      "summary": "定义 writing-beats 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 5,
+          "end": 5,
+          "requirement": "客户端策略",
+          "explanation": "策略显式关闭隐式调用，和同目录 SKILL.md 的触发声明配对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/in-progress/writing-fragments/SKILL.md",
+      "summary": "访谈作者，将具体经历和想法依次保存在一份材料文档中，供后续文章取用。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 3,
+          "requirement": "调用方式",
+          "explanation": "Claude Code 侧声明由用户显式点名。该技能源文件位于公开试验目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/in-progress/writing-fragments/agents/openai.yaml",
+      "summary": "定义 writing-fragments 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 5,
+          "end": 5,
+          "requirement": "客户端策略",
+          "explanation": "策略显式关闭隐式调用，和同目录 SKILL.md 的触发声明配对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/in-progress/writing-shape/SKILL.md",
+      "summary": "读取已有写作材料，逐段讨论结构和表达形式，让原始素材形成文章。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 3,
+          "requirement": "调用方式",
+          "explanation": "Claude Code 侧声明由用户显式点名。该技能源文件位于公开试验目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/in-progress/writing-shape/agents/openai.yaml",
+      "summary": "定义 writing-shape 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 5,
+          "end": 5,
+          "requirement": "客户端策略",
+          "explanation": "策略显式关闭隐式调用，和同目录 SKILL.md 的触发声明配对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/misc/README.md",
+      "summary": "4 个低频技能保留在源码中，正式插件清单和开发链接脚本均跳过这个目录。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "4 个低频技能保留在源码中，正式插件清单和开发链接脚本均跳过这个目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/misc/git-guardrails-claude-code/SKILL.md",
+      "summary": "配置 Claude Code 的命令执行前钩子，按列出的危险 Git 操作模式阻止命令。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 3,
+          "requirement": "调用方式",
+          "explanation": "描述同时供用户选择和模型判断何时调用。该技能源文件位于低频保留目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/misc/git-guardrails-claude-code/agents/openai.yaml",
+      "summary": "定义 git-guardrails-claude-code 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "选择器文案",
+          "explanation": "interface 提供展示文案。本文件没有关闭隐式调用的策略，模型可根据技能描述选择入口。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/misc/git-guardrails-claude-code/scripts/block-dangerous-git.sh",
+      "summary": "从钩子输入读取命令，对照预设模式，命中则返回退出码 2 通知客户端中止。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "从钩子输入读取命令，对照预设模式，命中则返回退出码 2 通知客户端中止。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/misc/migrate-to-shoehorn/SKILL.md",
+      "summary": "按测试替身的形状选择 shoehorn 写法，迁移测试中用于构造不完整对象的类型断言。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 3,
+          "requirement": "调用方式",
+          "explanation": "描述同时供用户选择和模型判断何时调用。该技能源文件位于低频保留目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/misc/migrate-to-shoehorn/agents/openai.yaml",
+      "summary": "定义 migrate-to-shoehorn 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "选择器文案",
+          "explanation": "interface 提供展示文案。本文件没有关闭隐式调用的策略，模型可根据技能描述选择入口。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/misc/scaffold-exercises/SKILL.md",
+      "summary": "按题目、变体和解答的组织约定生成练习目录，保证编号、入口和配套说明能够对应。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 3,
+          "requirement": "调用方式",
+          "explanation": "描述同时供用户选择和模型判断何时调用。该技能源文件位于低频保留目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/misc/scaffold-exercises/agents/openai.yaml",
+      "summary": "定义 scaffold-exercises 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "选择器文案",
+          "explanation": "interface 提供展示文案。本文件没有关闭隐式调用的策略，模型可根据技能描述选择入口。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/misc/setup-pre-commit/SKILL.md",
+      "summary": "把格式化、类型检查及测试接入提交前检查，列出 Husky 和暂存文件检查所需的配置。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 3,
+          "requirement": "调用方式",
+          "explanation": "描述同时供用户选择和模型判断何时调用。该技能源文件位于低频保留目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/misc/setup-pre-commit/agents/openai.yaml",
+      "summary": "定义 setup-pre-commit 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "选择器文案",
+          "explanation": "interface 提供展示文案。本文件没有关闭隐式调用的策略，模型可根据技能描述选择入口。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/productivity/README.md",
+      "summary": "7 个通用工作技能，包括访谈、教学、交接和写作。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "7 个通用工作技能，包括访谈、教学、交接和写作。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/productivity/grill-me/SKILL.md",
+      "summary": "把一次显式请求转交给 grilling，适合单纯梳理想法的访谈。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 3,
+          "requirement": "调用方式",
+          "explanation": "Claude Code 侧声明由用户显式点名。该技能源文件位于正式生产力目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/productivity/grill-me/agents/openai.yaml",
+      "summary": "定义 grill-me 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 5,
+          "end": 5,
+          "requirement": "客户端策略",
+          "explanation": "策略显式关闭隐式调用，和同目录 SKILL.md 的触发声明配对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/productivity/grilling/SKILL.md",
+      "summary": "分轮追问还会改变方案的决定。能从材料里核实的事实由代理先查，把需要人权衡的问题留给用户。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 3,
+          "requirement": "调用方式",
+          "explanation": "描述同时供用户选择和模型判断何时调用。该技能源文件位于正式生产力目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/productivity/grilling/agents/openai.yaml",
+      "summary": "定义 grilling 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "选择器文案",
+          "explanation": "interface 提供展示文案。本文件没有关闭隐式调用的策略，模型可根据技能描述选择入口。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/productivity/handoff/SKILL.md",
+      "summary": "把会话压缩为可交接的 Markdown 文档，记录时间和继续工作所需的线索，提醒接手者复核会变化的状态。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 3,
+          "requirement": "调用方式",
+          "explanation": "Claude Code 侧声明由用户显式点名。该技能源文件位于正式生产力目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/productivity/handoff/agents/openai.yaml",
+      "summary": "定义 handoff 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 5,
+          "end": 5,
+          "requirement": "客户端策略",
+          "explanation": "策略显式关闭隐式调用，和同目录 SKILL.md 的触发声明配对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/productivity/teach/LEARNING-RECORD-FORMAT.md",
+      "summary": "约定如何留下学习证据，便于下次教学判断已有掌握程度。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "约定如何留下学习证据，便于下次教学判断已有掌握程度。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/productivity/teach/MISSION-FORMAT.md",
+      "summary": "定义学习任务的目标、背景及记录形式。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "定义学习任务的目标、背景及记录形式。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/productivity/teach/RESOURCES-FORMAT.md",
+      "summary": "约定学习资料的归档方式，供后续课程继续取用。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "约定学习资料的归档方式，供后续课程继续取用。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/productivity/teach/SKILL.md",
+      "summary": "用工作目录保存学习目标、进度和资源，按已有掌握程度选择练习，使教学可以跨会话继续。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 3,
+          "requirement": "调用方式",
+          "explanation": "Claude Code 侧声明由用户显式点名。该技能源文件位于正式生产力目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/productivity/teach/agents/openai.yaml",
+      "summary": "定义 teach 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 5,
+          "end": 5,
+          "requirement": "客户端策略",
+          "explanation": "策略显式关闭隐式调用，和同目录 SKILL.md 的触发声明配对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/productivity/to-questionnaire/SKILL.md",
+      "summary": "把依赖另一位知情人回答的决策整理成 Markdown 问卷，提供必要上下文和答题方式。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 3,
+          "requirement": "调用方式",
+          "explanation": "Claude Code 侧声明由用户显式点名。该技能源文件位于正式生产力目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/productivity/to-questionnaire/agents/openai.yaml",
+      "summary": "定义 to-questionnaire 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 5,
+          "end": 5,
+          "requirement": "客户端策略",
+          "explanation": "策略显式关闭隐式调用，和同目录 SKILL.md 的触发声明配对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/productivity/wait-what/SKILL.md",
+      "summary": "当上一段解释难以理解时，补足缺失的背景，用仓库词汇表中的术语和更简单的表达重新说明。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 3,
+          "requirement": "调用方式",
+          "explanation": "Claude Code 侧声明由用户显式点名。该技能源文件位于正式生产力目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/productivity/wait-what/agents/openai.yaml",
+      "summary": "定义 wait-what 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 5,
+          "end": 5,
+          "requirement": "客户端策略",
+          "explanation": "策略显式关闭隐式调用，和同目录 SKILL.md 的触发声明配对。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/productivity/writing-for-agents/SKILL-MECHANICS.md",
+      "summary": "解释技能文件在代理环境中的加载和触发机制，帮助作者决定说明应该写在哪里。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "文件用途",
+          "explanation": "解释技能文件在代理环境中的加载和触发机制，帮助作者决定说明应该写在哪里。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/productivity/writing-for-agents/SKILL.md",
+      "summary": "指导如何写代理会加载的说明，决定哪些指令常驻、哪些材料按需引用，以及怎样给出清晰的完成条件。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 3,
+          "requirement": "调用方式",
+          "explanation": "描述同时供用户选择和模型判断何时调用。该技能源文件位于正式生产力目录。",
+          "inferred": false
+        }
+      ]
+    },
+    {
+      "path": "skills/productivity/writing-for-agents/agents/openai.yaml",
+      "summary": "定义 writing-for-agents 在 Codex 技能选择器中的名称与简述。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 1,
+          "requirement": "选择器文案",
+          "explanation": "interface 提供展示文案。本文件没有关闭隐式调用的策略，模型可根据技能描述选择入口。",
+          "inferred": false
+        }
+      ]
+    }
+  ]
+}

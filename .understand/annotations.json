@@ -1,0 +1,100 @@
+{
+  "title": "JetBrains 项目配置变更审阅",
+  "summary": "分支 understand 与本地的 origin/main 同指向 9169c92。扫描时只有 .idea/ 下 5 个未跟踪文件，涉及 IDE 如何加载项目、识别 Git、检查提交说明，以及 Git 应忽略哪些本地文件。",
+  "files": [
+    {
+      "path": ".idea/.gitignore",
+      "summary": "为 .idea/ 下的本地文件设置 Git 忽略规则。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 1,
+          "end": 5,
+          "requirement": "保留个人工作区设置",
+          "explanation": "规则以斜杠起头，相对于这份 .gitignore 所在的 .idea/ 目录生效，覆盖 shelf/、workspace.xml 和 markdown.xml。",
+          "inferred": true
+        },
+        {
+          "side": "new",
+          "start": 6,
+          "end": 12,
+          "requirement": "忽略本地请求、查询与数据源文件",
+          "explanation": "列出的目录和本地数据源文件会被 Git 忽略。仓库其他目录里的同名文件不受这份配置影响。",
+          "inferred": true
+        }
+      ]
+    },
+    {
+      "path": ".idea/conventionalCommit.xml",
+      "summary": "文件仅声明名为 general 的组件及其版本。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 3,
+          "requirement": "保存提交相关组件的配置",
+          "explanation": "组件版本为 2，没有列出提交类型、消息模板或校验规则。仅凭文件名无法确认团队采用了哪套提交规范。",
+          "inferred": true
+        }
+      ]
+    },
+    {
+      "path": ".idea/modules.xml",
+      "summary": "在项目的模块列表中登记 skills-mt。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 6,
+          "requirement": "打开项目时加载模块定义",
+          "explanation": "模块列表通过 $PROJECT_DIR$ 指向 .idea/skills-mt.iml。IDE 依靠这个相对位置找到模块，移动或重命名 .iml 文件时需要同步更新引用。",
+          "inferred": true
+        }
+      ]
+    },
+    {
+      "path": ".idea/skills-mt.iml",
+      "summary": "定义 skills-mt 在 IDE 中的模块类型、内容根目录和 SDK 来源。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 2,
+          "end": 4,
+          "requirement": "确定 IDE 将哪些文件视为模块内容",
+          "explanation": "模块类型为 WEB_MODULE，内容根目录写作 $MODULE_DIR$。这里的路径由 IDE 解析，若项目视图缺少文件，可在模块设置中核对实际内容根目录。",
+          "inferred": true
+        },
+        {
+          "side": "new",
+          "start": 5,
+          "end": 6,
+          "requirement": "沿用项目 SDK",
+          "explanation": "inheritedJdk 表示模块继承项目级 SDK，文件本身没有指定版本。sourceFolder 条目将 forTests 设为 false。",
+          "inferred": true
+        }
+      ]
+    },
+    {
+      "path": ".idea/vcs.xml",
+      "summary": "启用 IDE 提交说明检查，并登记 Git 目录映射。",
+      "annotations": [
+        {
+          "side": "new",
+          "start": 3,
+          "end": 8,
+          "requirement": "编辑提交说明时提示格式、拼写和命名问题",
+          "explanation": "格式与命名检查的级别为 WARNING，拼写检查的级别为 TYPO。这些配置作用于 IDE，文件中没有定义 Git 钩子或 CI 校验。",
+          "inferred": true
+        },
+        {
+          "side": "new",
+          "start": 10,
+          "end": 12,
+          "requirement": "让 IDE 通过 Git 管理该项目",
+          "explanation": "VcsDirectoryMappings 中的空目录映射使用 Git，使 IDE 能在项目中提供版本控制操作。",
+          "inferred": true
+        }
+      ]
+    }
+  ]
+}
